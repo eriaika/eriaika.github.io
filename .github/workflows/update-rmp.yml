@@ -1,0 +1,67 @@
+# -------------------------------------------------------------------------
+# 指導せんデータ（rmp.json）の月次自動更新
+#
+# 置き場所: eriaika/eriaika.github.io リポジトリの
+#           .github/workflows/update-rmp.yml
+#
+# 併せて、このアプリの scripts/scrape_rmp.py を同リポジトリの
+#           .github/scripts/scrape_rmp.py
+# としてコピーしておく（中身は完全に同一）。
+#
+# 動作:
+#   - 毎月1日 21:00 UTC（日本時間 2日 06:00）に自動実行
+#   - 手動実行も可（Actions タブ → Run workflow）
+#   - PMDA を巡回して rmp.json を再生成し、差分があればコミット
+# -------------------------------------------------------------------------
+name: Update rmp.json (PMDA 指導せん)
+
+on:
+  schedule:
+    - cron: "0 21 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-rmp
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Scrape PMDA and regenerate rmp.json
+        run: |
+          python .github/scripts/scrape_rmp.py
+          # 安全策：新しい品目数が、今の rmp.json の8割未満（または150未満）なら差し替えずに失敗にする
+          python - <<'PY'
+          import json, sys
+          new = json.load(open('.github/scripts/out/rmp.json'))
+          old = json.load(open('rmp.json'))
+          n, o = new['count'], old['count']
+          print(f'count: {o} -> {n}')
+          if n < 150 or n < o * 0.8:
+              print('品目数が大きく減ったため、差し替えを中止します（PMDAのページ構造の変更などを確認してください）')
+              sys.exit(1)
+          PY
+          cp .github/scripts/out/rmp.json ./rmp.json
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- rmp.json; then
+            echo "no changes"
+            exit 0
+          fi
+          git config user.name  "aikadrill-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add rmp.json
+          git commit -m "chore: refresh rmp.json ($(date -u +%Y-%m-%d))"
+          git push
