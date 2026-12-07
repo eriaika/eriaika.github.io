@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-09-07T00:11:50Z",
+ "generatedAt": "2026-12-07T02:48:45Z",
  "source": "https://www.pmda.go.jp/rmpHtmlList.html",
  "note": "PMDA『RMP提出品目一覧』の各品目詳細から「RMP資材（患者向け）」を抽出。PDFの著作権はPMDA・各社に帰属。本データはリンクのみ。",
- "count": 305,
+ "count": 317,
  "items": [
   {
    "brandNames": [
@@ -36,7 +36,7 @@
    "patientMaterials": [
     {
      "title": "アイザベイによる治療をはじめられる患者さんとそのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/800126/5178330d-0a62-4fda-88ad-506e84087bd5/800126_1319409A1025_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/800126/5178330d-0a62-4fda-88ad-506e84087bd5/800126_1319409A1025_02_003RMPm.pdf"
     },
     {
      "title": "アイザベイ硝子体内注射液による治療を受ける患者さんへの注意事項",
@@ -51,7 +51,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1319409",
    "submittedYm": "2025年10月",
-   "updatedYm": "2026年04月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -155,11 +155,11 @@
    "patientMaterials": [
     {
      "title": "アクテムラによる治療を行っている患者さんへ「高安動脈炎，巨細胞性動脈炎」編",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/20978cae-6604-4049-9169-a69887324b62/450045_6399421G1022_01_004RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/20978cae-6604-4049-9169-a69887324b62/450045_6399421G1022_01_005RMPm.pdf"
     },
     {
      "title": "アクテムラ体調チェック表",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/20978cae-6604-4049-9169-a69887324b62/450045_6399421G1022_04_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/20978cae-6604-4049-9169-a69887324b62/450045_6399421G1022_04_004RMPm.pdf"
     },
     {
      "title": "アクテムラ自己注射ガイドブック",
@@ -173,12 +173,12 @@
     },
     {
      "title": "アクテムラ適正使用ガイド（TAK・GCA編）",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/20978cae-6604-4049-9169-a69887324b62/450045_6399421G1022_03_005RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/20978cae-6604-4049-9169-a69887324b62/450045_6399421G1022_03_006RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/6399421",
    "submittedYm": "2019年03月",
-   "updatedYm": "2026年06月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -191,11 +191,11 @@
    "patientMaterials": [
     {
      "title": "アクテムラによる治療を行っている患者さんへ「高安動脈炎，巨細胞性動脈炎」編",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/20978cae-6604-4049-9169-a69887324b62/450045_6399421G1022_01_004RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/20978cae-6604-4049-9169-a69887324b62/450045_6399421G1022_01_005RMPm.pdf"
     },
     {
      "title": "アクテムラ体調チェック表",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/20978cae-6604-4049-9169-a69887324b62/450045_6399421G1022_04_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/20978cae-6604-4049-9169-a69887324b62/450045_6399421G1022_04_004RMPm.pdf"
     },
     {
      "title": "アクテムラ自己注射ガイドブック",
@@ -209,12 +209,12 @@
     },
     {
      "title": "アクテムラ適正使用ガイド（TAK・GCA編）",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/20978cae-6604-4049-9169-a69887324b62/450045_6399421G1022_03_005RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/20978cae-6604-4049-9169-a69887324b62/450045_6399421G1022_03_006RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/6399421",
    "submittedYm": "2017年08月",
-   "updatedYm": "2026年06月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -275,7 +275,7 @@
     },
     {
      "title": "アジョビ自己注射のためのガイドブック",
-     "url": "https://www.pmda.go.jp/RMP/www/180078/15617a69-d4b0-455e-a23c-38c4c994b454/180078_1190407G1023_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/180078/15617a69-d4b0-455e-a23c-38c4c994b454/180078_1190407G1023_03_002RMPm.pdf"
     }
    ],
    "hcpMaterials": [
@@ -286,7 +286,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1190407",
    "submittedYm": "2021年06月",
-   "updatedYm": "2024年10月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -450,7 +450,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291069",
    "submittedYm": "2021年03月",
-   "updatedYm": "2026年02月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -462,34 +462,34 @@
    "patientMaterials": [
     {
      "title": "アレセンサ患者ハンドブック（ALK融合遺伝子陽性の進行再発固形癌）",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/1e8dc7a7-47ec-4ec7-b8a5-242720b61844/450045_4291032M3021_06_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/1e8dc7a7-47ec-4ec7-b8a5-242720b61844/450045_4291032M3021_06_002RMPm.pdf"
     },
     {
      "title": "アレセンサ患者ハンドブック（ALK融合遺伝子陽性の非小細胞肺癌における術後補助療法）",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/1e8dc7a7-47ec-4ec7-b8a5-242720b61844/450045_4291032M3021_04_000RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/1e8dc7a7-47ec-4ec7-b8a5-242720b61844/450045_4291032M3021_04_001RMPm.pdf"
     },
     {
      "title": "アレセンサ患者ハンドブック（再発又は難治性のALK融合遺伝子陽性の未分化大細胞リンパ腫）",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/1e8dc7a7-47ec-4ec7-b8a5-242720b61844/450045_4291032M3021_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/1e8dc7a7-47ec-4ec7-b8a5-242720b61844/450045_4291032M3021_03_002RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "アレセンサ適正使用ガイド（ALK融合遺伝子陽性の進行・再発の固形癌）",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/1e8dc7a7-47ec-4ec7-b8a5-242720b61844/450045_4291032M3021_05_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/1e8dc7a7-47ec-4ec7-b8a5-242720b61844/450045_4291032M3021_05_002RMPm.pdf"
     },
     {
      "title": "アレセンサ適正使用ガイド（ALK融合遺伝子陽性の非小細胞肺癌）",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/1e8dc7a7-47ec-4ec7-b8a5-242720b61844/450045_4291032M3021_00_005RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/1e8dc7a7-47ec-4ec7-b8a5-242720b61844/450045_4291032M3021_00_006RMPm.pdf"
     },
     {
      "title": "アレセンサ適正使用ガイド（再発又は難治性のALK融合遺伝子陽性の未分化大細胞リンパ腫）",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/1e8dc7a7-47ec-4ec7-b8a5-242720b61844/450045_4291032M3021_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/1e8dc7a7-47ec-4ec7-b8a5-242720b61844/450045_4291032M3021_02_003RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291032",
    "submittedYm": "2014年07月",
-   "updatedYm": "2026年05月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -586,7 +586,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3339003",
    "submittedYm": "2022年07月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -632,7 +632,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3339003",
    "submittedYm": "2015年10月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -645,18 +645,18 @@
    "patientMaterials": [
     {
      "title": "イミフィンジとイジュドの治療を受けられる方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/670227/8472d2c2-7bc2-42b6-8097-ac0277829c13/670227_4291465A1020_02_005RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670227/8472d2c2-7bc2-42b6-8097-ac0277829c13/670227_4291465A1020_02_006RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/670227/8472d2c2-7bc2-42b6-8097-ac0277829c13/670227_4291465A1020_01_007RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670227/8472d2c2-7bc2-42b6-8097-ac0277829c13/670227_4291465A1020_01_008RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291465",
    "submittedYm": "2022年12月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -676,6 +676,30 @@
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2499015",
    "submittedYm": "2021年05月",
    "updatedYm": "2022年04月",
+   "kanaGroup": "ア-オ"
+  },
+  {
+   "brandNames": [
+    "イソトレックスカプセル8mg",
+    "イソトレックスカプセル16mg"
+   ],
+   "company": "サンファーマ株式会社",
+   "genericName": "イソトレチノイン",
+   "patientMaterials": [
+    {
+     "title": "イソトレックスカプセル ハンドブック",
+     "url": "https://www.pmda.go.jp/RMP/www/480866/b08a223e-aea5-4e04-8286-1d2194c24f3d/480866_42910J5M1025_02_001RMPm.pdf"
+    }
+   ],
+   "hcpMaterials": [
+    {
+     "title": "適正使用ガイド",
+     "url": "https://www.pmda.go.jp/RMP/www/480866/b08a223e-aea5-4e04-8286-1d2194c24f3d/480866_42910J5M1025_01_001RMPm.pdf"
+    }
+   ],
+   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291101",
+   "submittedYm": "2026年06月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -740,12 +764,12 @@
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/530191/0f22e2ff-f0f0-46a4-bc80-c8800def1f9b/530191_42910H9M1029_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/530191/0f22e2ff-f0f0-46a4-bc80-c8800def1f9b/530191_4291095M1024_01_002RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291095",
    "submittedYm": "2025年09月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -758,18 +782,18 @@
    "patientMaterials": [
     {
      "title": "乳がん治療薬イブランス錠25mg・125mgを服用される患者さんとご家族の皆様へ",
-     "url": "https://www.pmda.go.jp/RMP/www/672212/d0829598-8882-4704-8fcd-5a73b69f15fe/672212_4291051F1022_20_004RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/672212/d0829598-8882-4704-8fcd-5a73b69f15fe/672212_4291051F1022_20_005RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "医療関係者の方へのお願い イブランス錠の注意を要する副作用とその対策－間質性肺疾患－",
-     "url": "https://www.pmda.go.jp/RMP/www/672212/d0829598-8882-4704-8fcd-5a73b69f15fe/672212_4291051F1022_10_006RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/672212/d0829598-8882-4704-8fcd-5a73b69f15fe/672212_4291051F1022_10_007RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291051",
    "submittedYm": "2020年09月",
-   "updatedYm": "2026年07月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -809,22 +833,22 @@
    "patientMaterials": [
     {
      "title": "イミフィンジとイジュドの治療を受けられる方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/670227/9846dd8d-b1c9-4b11-8177-4ea809e0afdc/670227_4291443A1023_03_005RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670227/9846dd8d-b1c9-4b11-8177-4ea809e0afdc/670227_4291443A1023_03_006RMPm.pdf"
     },
     {
      "title": "イミフィンジの治療を受けられる方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/670227/9846dd8d-b1c9-4b11-8177-4ea809e0afdc/670227_4291443A1023_02_009RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670227/9846dd8d-b1c9-4b11-8177-4ea809e0afdc/670227_4291443A1023_02_010RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/670227/9846dd8d-b1c9-4b11-8177-4ea809e0afdc/670227_4291443A1023_01_014RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670227/9846dd8d-b1c9-4b11-8177-4ea809e0afdc/670227_4291443A1023_01_015RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291443",
    "submittedYm": "2018年06月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -929,6 +953,38 @@
   },
   {
    "brandNames": [
+    "ウエキクス錠5mg",
+    "ウエキクス錠20mg"
+   ],
+   "company": "ヴィアトリス製薬合同会社",
+   "genericName": "ピトリサント塩酸塩",
+   "patientMaterials": [
+    {
+     "title": "ナルコレプシーでウエキクス錠を服用される方へ",
+     "url": "https://www.pmda.go.jp/RMP/www/671450/bb9fdb2d-ce43-44bd-a91c-3bb8bc0d9e33/671450_11790C6F1024_40_001RMPm.pdf"
+    },
+    {
+     "title": "閉塞性睡眠時無呼吸症候群でウエキクス錠を服用される方へ",
+     "url": "https://www.pmda.go.jp/RMP/www/671450/bb9fdb2d-ce43-44bd-a91c-3bb8bc0d9e33/671450_11790C6F1024_30_001RMPm.pdf"
+    }
+   ],
+   "hcpMaterials": [
+    {
+     "title": "適正使用ガイド（ナルコレプシー）",
+     "url": "https://www.pmda.go.jp/RMP/www/671450/bb9fdb2d-ce43-44bd-a91c-3bb8bc0d9e33/671450_11790C6F1024_20_001RMPm.pdf"
+    },
+    {
+     "title": "適正使用ガイド（閉塞性睡眠時無呼吸症候群）",
+     "url": "https://www.pmda.go.jp/RMP/www/671450/bb9fdb2d-ce43-44bd-a91c-3bb8bc0d9e33/671450_11790C6F1024_10_001RMPm.pdf"
+    }
+   ],
+   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/11790C6",
+   "submittedYm": "2026年09月",
+   "updatedYm": null,
+   "kanaGroup": "ア-オ"
+  },
+  {
+   "brandNames": [
     "ウゴービ皮下注0.25mgSD／ウゴービ皮下注0.5mgSD／ウゴービ皮下注1.0mgSD／ウゴービ皮下注1.7mgSD／ウゴービ皮下注2.4mgSD"
    ],
    "company": "ノボ ノルディスク ファーマ株式会社",
@@ -991,6 +1047,31 @@
   },
   {
    "brandNames": [
+    "ウステキヌマブBS皮下注45mgシリンジ「F」",
+    "ウステキヌマブBS皮下注90mgシリンジ「F」",
+    "ウステキヌマブBS点滴静注130mg「F」"
+   ],
+   "company": "富士製薬工業株式会社",
+   "genericName": "ウステキヌマブ（遺伝子組換え）［ウステキヌマブ後続1］",
+   "patientMaterials": [
+    {
+     "title": "ウステキヌマブBS「F」によるクローン病治療を受けられる患者さんとご家族へ",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/822e0058-e236-43e3-ae0f-a430d1236249/670109_3999473G1029_02_002RMPm.pdf"
+    }
+   ],
+   "hcpMaterials": [
+    {
+     "title": "ウステキヌマブBS「F」適正使用ガイド　クローン病",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/822e0058-e236-43e3-ae0f-a430d1236249/670109_3999473G1029_01_002RMPm.pdf"
+    }
+   ],
+   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3999473",
+   "submittedYm": "2023年09月",
+   "updatedYm": "2026年11月",
+   "kanaGroup": "ア-オ"
+  },
+  {
+   "brandNames": [
     "ウステキヌマブBS点滴静注130mg「YD」"
    ],
    "company": "陽進堂ホールディングス株式会社",
@@ -998,30 +1079,42 @@
    "patientMaterials": [
     {
      "title": "ウステキヌマブBS「YD」によるクローン病治療について",
-     "url": "https://www.pmda.go.jp/RMP/www/830001/096e9719-700f-4ca3-8d4c-2ee782ea9ec5/830001_39994F4A1027_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/830001/096e9719-700f-4ca3-8d4c-2ee782ea9ec5/830001_3999474A1020_02_003RMPm.pdf"
+    },
+    {
+     "title": "ウステキヌマブBS「YD」によるクローン病治療について",
+     "url": "https://www.pmda.go.jp/RMP/www/830001/65b4bd2e-24d7-467c-acbd-5ac657be5b64/830001_3999474G1023_02_001RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "ウステキヌマブBS「YD」適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/830001/096e9719-700f-4ca3-8d4c-2ee782ea9ec5/830001_39994F4A1027_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/830001/096e9719-700f-4ca3-8d4c-2ee782ea9ec5/830001_3999474A1020_01_003RMPm.pdf"
+    },
+    {
+     "title": "ウステキヌマブBS「YD」適正使用ガイド",
+     "url": "https://www.pmda.go.jp/RMP/www/830001/65b4bd2e-24d7-467c-acbd-5ac657be5b64/830001_3999474G1023_01_002RMPm.pdf"
     }
    ],
-   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/39994F4",
+   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3999474",
    "submittedYm": "2026年08月",
-   "updatedYm": null,
+   "updatedYm": "2026年11月",
    "kanaGroup": "ア-オ"
   },
   {
    "brandNames": [
-    "ウステキヌマブBS点滴静注130㎎「CT」"
+    "ウステキヌマブBS点滴静注130mg「CT」"
    ],
    "company": "セルトリオン・ヘルスケア・ジャパン株式会社",
    "genericName": "ウステキヌマブ（遺伝子組換え）［ウステキヌマブ後続3］",
    "patientMaterials": [
     {
-     "title": "ウステキヌマブBS点滴静注130㎎「CT」によるクローン病治療について",
-     "url": "https://www.pmda.go.jp/RMP/www/381103/69a2117c-d0f2-4b2b-8d33-65b6b520066a/381103_39994F6A1026_02_001RMPm.pdf"
+     "title": "ウステキヌマブBS「CT」によるクローン病治療について",
+     "url": "https://www.pmda.go.jp/RMP/www/381103/69a2117c-d0f2-4b2b-8d33-65b6b520066a/381103_3999475A1025_02_002RMPm.pdf"
+    },
+    {
+     "title": "ウステキヌマブBS「CT」によるクローン病治療について",
+     "url": "https://www.pmda.go.jp/RMP/www/381103/b3661823-a769-4c25-9656-f479cbdefc78/381103_3999475G1028_02_001RMPm.pdf"
     }
    ],
    "hcpMaterials": [
@@ -1036,7 +1129,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3999475",
    "submittedYm": "2026年04月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -1060,31 +1153,38 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3999476",
    "submittedYm": "2025年12月",
-   "updatedYm": "2026年09月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ア-オ"
   },
   {
    "brandNames": [
-    "ウステキヌマブBS皮下注45mgシリンジ「F」",
-    "ウステキヌマブBS皮下注90mgシリンジ「F」"
+    "ウステキヌマブBS皮下注45mgシリンジ「YD」"
    ],
-   "company": "富士製薬工業株式会社",
-   "genericName": "ウステキヌマブ（遺伝子組換え）［ウステキヌマブ後続1］",
+   "company": "陽進堂ホールディングス株式会社",
+   "genericName": "ウステキヌマブ（遺伝子組換え）［ウステキヌマブ後続2］",
    "patientMaterials": [
     {
-     "title": "ウステキヌマブBS皮下注シリンジ「F」による治療を受けられる患者さんとご家族へ",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/822e0058-e236-43e3-ae0f-a430d1236249/670109_3999473G1029_02_001RMPm.pdf"
+     "title": "ウステキヌマブBS「YD」によるクローン病治療について",
+     "url": "https://www.pmda.go.jp/RMP/www/830001/096e9719-700f-4ca3-8d4c-2ee782ea9ec5/830001_3999474A1020_02_003RMPm.pdf"
+    },
+    {
+     "title": "ウステキヌマブBS「YD」によるクローン病治療について",
+     "url": "https://www.pmda.go.jp/RMP/www/830001/65b4bd2e-24d7-467c-acbd-5ac657be5b64/830001_3999474G1023_02_001RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
-     "title": "ウステキヌマブBS皮下注シリンジ「F」適正使用ガイド　クローン病",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/822e0058-e236-43e3-ae0f-a430d1236249/670109_3999473G1029_01_001RMPm.pdf"
+     "title": "ウステキヌマブBS「YD」適正使用ガイド",
+     "url": "https://www.pmda.go.jp/RMP/www/830001/096e9719-700f-4ca3-8d4c-2ee782ea9ec5/830001_3999474A1020_01_003RMPm.pdf"
+    },
+    {
+     "title": "ウステキヌマブBS「YD」適正使用ガイド",
+     "url": "https://www.pmda.go.jp/RMP/www/830001/65b4bd2e-24d7-467c-acbd-5ac657be5b64/830001_3999474G1023_01_002RMPm.pdf"
     }
    ],
-   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3999473",
-   "submittedYm": "2023年09月",
-   "updatedYm": "2026年08月",
+   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3999474",
+   "submittedYm": "2025年01月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -1095,8 +1195,12 @@
    "genericName": "ウステキヌマブ（遺伝子組換え）［ウステキヌマブ後続3］",
    "patientMaterials": [
     {
-     "title": "ウステキヌマブBS点滴静注130㎎「CT」によるクローン病治療について",
-     "url": "https://www.pmda.go.jp/RMP/www/381103/69a2117c-d0f2-4b2b-8d33-65b6b520066a/381103_39994F6A1026_02_001RMPm.pdf"
+     "title": "ウステキヌマブBS「CT」によるクローン病治療について",
+     "url": "https://www.pmda.go.jp/RMP/www/381103/69a2117c-d0f2-4b2b-8d33-65b6b520066a/381103_3999475A1025_02_002RMPm.pdf"
+    },
+    {
+     "title": "ウステキヌマブBS「CT」によるクローン病治療について",
+     "url": "https://www.pmda.go.jp/RMP/www/381103/b3661823-a769-4c25-9656-f479cbdefc78/381103_3999475G1028_02_001RMPm.pdf"
     }
    ],
    "hcpMaterials": [
@@ -1111,7 +1215,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3999475",
    "submittedYm": "2025年04月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -1136,6 +1240,32 @@
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2190419",
    "submittedYm": "2025年07月",
    "updatedYm": "2026年08月",
+   "kanaGroup": "ア-オ"
+  },
+  {
+   "brandNames": [
+    "エキスコプリ錠12.5mg",
+    "エキスコプリ錠50mg",
+    "エキスコプリ錠100mg",
+    "エキスコプリ錠200mg"
+   ],
+   "company": "小野薬品工業株式会社",
+   "genericName": "セノバメート",
+   "patientMaterials": [
+    {
+     "title": "エキスコプリ を服用の患者さんへ",
+     "url": "https://www.pmda.go.jp/RMP/www/180188/c1fe8dd4-32cd-4607-a69e-92bae7e72dfd/180188_11390B2F1027_02_001RMPm.pdf"
+    }
+   ],
+   "hcpMaterials": [
+    {
+     "title": "適正使用ガイド",
+     "url": "https://www.pmda.go.jp/RMP/www/180188/c1fe8dd4-32cd-4607-a69e-92bae7e72dfd/180188_11390B2F1027_01_001RMPm.pdf"
+    }
+   ],
+   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1139018",
+   "submittedYm": "2026年09月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -1198,7 +1328,7 @@
    "patientMaterials": [
     {
      "title": "ラジカットによる筋萎縮性側索硬化症（ALS）治療を受けられる患者さんとご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/400315/6eba6676-657f-43cb-a9ad-b00dd4a8b6e6/400315_1190401A1023_03_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/340018/b1e91301-2377-4d7c-9326-828bce7d8b34/340018_1190401A1023_03_001RMPm.pdf"
     },
     {
      "title": "エダラボン「NP」による筋萎縮性側索硬化症（ALS）治療を受けられる患者さんとご家族の方へ",
@@ -1208,11 +1338,11 @@
    "hcpMaterials": [
     {
      "title": "筋萎縮性側索硬化症（ALS）在宅診療の手引き",
-     "url": "https://www.pmda.go.jp/RMP/www/400315/6eba6676-657f-43cb-a9ad-b00dd4a8b6e6/400315_1190401A1023_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/340018/b1e91301-2377-4d7c-9326-828bce7d8b34/340018_1190401A1023_02_001RMPm.pdf"
     },
     {
      "title": "筋萎縮性側索硬化症（ALS）適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/400315/6eba6676-657f-43cb-a9ad-b00dd4a8b6e6/400315_1190401A1023_01_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/340018/b1e91301-2377-4d7c-9326-828bce7d8b34/340018_1190401A1023_01_001RMPm.pdf"
     },
     {
      "title": "筋萎縮性側索硬化症（ALS）在宅診療の手引き",
@@ -1237,18 +1367,18 @@
    "patientMaterials": [
     {
      "title": "エドルミズを服用される患者さんとご家族のみなさまへ",
-     "url": "https://www.pmda.go.jp/RMP/www/180188/bf917df9-60ad-430d-b00f-8ccab5cb7262/180188_39990D8F1022_01_004RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/180188/bf917df9-60ad-430d-b00f-8ccab5cb7262/180188_39990D8F1022_01_005RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/180188/bf917df9-60ad-430d-b00f-8ccab5cb7262/180188_39990D8F1022_02_007RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/180188/bf917df9-60ad-430d-b00f-8ccab5cb7262/180188_39990D8F1022_02_008RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3999054",
    "submittedYm": "2021年01月",
-   "updatedYm": "2026年04月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -1299,7 +1429,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2189021",
    "submittedYm": "2022年06月",
-   "updatedYm": "2026年03月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -1380,18 +1510,18 @@
    "patientMaterials": [
     {
      "title": "エプキンリ連絡カード",
-     "url": "https://www.pmda.go.jp/RMP/www/343257/a5c3de3c-3e1f-4e72-81ad-b905ed9ac68f/343257_42914F4A1025_02_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/343257/a5c3de3c-3e1f-4e72-81ad-b905ed9ac68f/343257_4291469A1028_02_001RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/343257/a5c3de3c-3e1f-4e72-81ad-b905ed9ac68f/343257_4291469A1028_01_004RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/343257/a5c3de3c-3e1f-4e72-81ad-b905ed9ac68f/343257_4291469A1028_01_005RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291469",
    "submittedYm": "2023年10月",
-   "updatedYm": "2026年05月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -1479,18 +1609,18 @@
    "patientMaterials": [
     {
      "title": "エムネクスパイクの接種を受ける方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/790314/c5ebaa0b-8dde-43ec-97d6-87095d0cc996/790314_631341TG1023_02_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/790314/c5ebaa0b-8dde-43ec-97d6-87095d0cc996/790314_631341TG1023_02_002RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/790314/c5ebaa0b-8dde-43ec-97d6-87095d0cc996/790314_631341TG1023_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/790314/c5ebaa0b-8dde-43ec-97d6-87095d0cc996/790314_631341TG1023_01_002RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/631341T",
    "submittedYm": "2026年05月",
-   "updatedYm": null,
+   "updatedYm": "2026年08月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -1526,6 +1656,37 @@
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3999470",
    "submittedYm": "2023年03月",
    "updatedYm": "2026年04月",
+   "kanaGroup": "ア-オ"
+  },
+  {
+   "brandNames": [
+    "エラヒア点滴静注100mg"
+   ],
+   "company": "武田薬品工業株式会社",
+   "genericName": "ミルベツキシマブ　ソラブタンシン（遺伝子組換え）",
+   "patientMaterials": [
+    {
+     "title": "エラヒアの治療を受けられる際の注意事項",
+     "url": "https://www.pmda.go.jp/RMP/www/400256/4caabb3d-8f05-4dd7-9e35-aa4ec2937510/400256_42914H1A1029_04_001RMPm.pdf"
+    }
+   ],
+   "hcpMaterials": [
+    {
+     "title": "エラヒアを投与する際の留意事項",
+     "url": "https://www.pmda.go.jp/RMP/www/400256/4caabb3d-8f05-4dd7-9e35-aa4ec2937510/400256_4291486A1021_01_001RMPm.pdf"
+    },
+    {
+     "title": "眼科コンサルテーションシート",
+     "url": "https://www.pmda.go.jp/RMP/www/400256/4caabb3d-8f05-4dd7-9e35-aa4ec2937510/400256_4291486A1021_03_001RMPm.pdf"
+    },
+    {
+     "title": "眼障害マネジメントガイド",
+     "url": "https://www.pmda.go.jp/RMP/www/400256/4caabb3d-8f05-4dd7-9e35-aa4ec2937510/400256_4291486A1021_02_001RMPm.pdf"
+    }
+   ],
+   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291486",
+   "submittedYm": "2026年09月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -1567,12 +1728,12 @@
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/672212/b02c7946-a85b-4dbb-9dcb-c08ba7e39ca5/672212_42914F5A1020_10_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/672212/b02c7946-a85b-4dbb-9dcb-c08ba7e39ca5/672212_42914F5A1020_10_004RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291470",
    "submittedYm": "2024年04月",
-   "updatedYm": "2026年05月",
+   "updatedYm": "2026年08月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -1688,12 +1849,12 @@
    "hcpMaterials": [
     {
      "title": "エンハーツ適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/430574/d0b29598-fe09-4105-a18e-b5ae425a092e/430574_42914D0D1026_10_011RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/430574/d0b29598-fe09-4105-a18e-b5ae425a092e/430574_42914D0D1026_10_012RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291452",
    "submittedYm": "2020年04月",
-   "updatedYm": "2026年03月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -1719,16 +1880,40 @@
    "hcpMaterials": [
     {
      "title": "エンレスト適正使用ガイド　エンレストを適正にご使用いただくために（慢性心不全）",
-     "url": "https://www.pmda.go.jp/RMP/www/300242/a7f3f316-151d-4022-b40c-74f937e11c1a/300242_2190041F1027_01_007RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300242/a7f3f316-151d-4022-b40c-74f937e11c1a/300242_2190041F1027_01_008RMPm.pdf"
     },
     {
      "title": "エンレスト適正使用ガイド　エンレストを適正にご使用いただくために（高血圧症）",
-     "url": "https://www.pmda.go.jp/RMP/www/300242/a7f3f316-151d-4022-b40c-74f937e11c1a/300242_2190041F1027_03_004RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300242/a7f3f316-151d-4022-b40c-74f937e11c1a/300242_2190041F1027_03_005RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2190041",
    "submittedYm": "2020年07月",
-   "updatedYm": "2025年09月",
+   "updatedYm": "2026年11月",
+   "kanaGroup": "ア-オ"
+  },
+  {
+   "brandNames": [
+    "オジェンダ錠100mg",
+    "オジェンダドライシロップ300mg"
+   ],
+   "company": "IPSEN株式会社",
+   "genericName": "トボラフェニブ",
+   "patientMaterials": [
+    {
+     "title": "オジェンダ錠／オジェンダドライシロップを服用される患者さんおよびご家族の方へ",
+     "url": "https://www.pmda.go.jp/RMP/www/151077/f10ea9f5-a0f3-4bfc-b7e2-ff6b2f404f80/151077_42910K0R1023_01_001RMPm.pdf"
+    }
+   ],
+   "hcpMaterials": [
+    {
+     "title": "適正使用ガイド",
+     "url": "https://www.pmda.go.jp/RMP/www/151077/f10ea9f5-a0f3-4bfc-b7e2-ff6b2f404f80/151077_4291105F1020_02_001RMPm.pdf"
+    }
+   ],
+   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291105",
+   "submittedYm": "2026年10月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -1801,21 +1986,17 @@
     {
      "title": "オフェブを服用される患者さんとご家族の方へ（進行性肺線維症）",
      "url": "https://www.pmda.go.jp/RMP/www/650168/db1aa115-99c0-49dc-92c7-c16a61e91339/650168_3999039M1022_04_005RMPm.pdf"
-    },
-    {
-     "title": "オフェブを服用される患者さんへ（特発性肺線維症）",
-     "url": "https://www.pmda.go.jp/RMP/www/650168/db1aa115-99c0-49dc-92c7-c16a61e91339/650168_3999039M1022_02_006RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "オフェブ適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/650168/db1aa115-99c0-49dc-92c7-c16a61e91339/650168_3999039M1022_01_020RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/650168/db1aa115-99c0-49dc-92c7-c16a61e91339/650168_3999039M1022_01_021RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3999039",
    "submittedYm": "2015年07月",
-   "updatedYm": "2026年06月",
+   "updatedYm": "2026年08月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -1830,22 +2011,22 @@
    "patientMaterials": [
     {
      "title": "オプジーボによる治療を受ける方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/180188/a3a75261-9c19-4494-a9ff-cb2cf22dfa5b/180188_4291427A1024_08_027RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/180188/a3a75261-9c19-4494-a9ff-cb2cf22dfa5b/180188_4291427A1024_08_028RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "適正使用ガイド（併用療法）",
-     "url": "https://www.pmda.go.jp/RMP/www/180188/a3a75261-9c19-4494-a9ff-cb2cf22dfa5b/180188_4291427A1024_10_025RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/180188/a3a75261-9c19-4494-a9ff-cb2cf22dfa5b/180188_4291427A1024_10_026RMPm.pdf"
     },
     {
      "title": "適正使用ガイド（単剤療法）",
-     "url": "https://www.pmda.go.jp/RMP/www/180188/a3a75261-9c19-4494-a9ff-cb2cf22dfa5b/180188_4291427A1024_09_026RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/180188/a3a75261-9c19-4494-a9ff-cb2cf22dfa5b/180188_4291427A1024_09_027RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291427",
    "submittedYm": "2014年07月",
-   "updatedYm": "2026年07月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -1900,6 +2081,10 @@
    "genericName": "ベロトラルスタット塩酸塩",
    "patientMaterials": [
     {
+     "title": "オラデオ顆粒分包72mg,96mg,108mg,132mgを服用される患者さんとご家族のみなさまへ",
+     "url": "https://www.pmda.go.jp/RMP/www/181251/9ff50652-ca14-4019-b9c0-9f5dc7a2ba53/181251_44900C3D1027_02_001RMPm.pdf"
+    },
+    {
      "title": "オラデオカプセル150mgを服用される患者さんとご家族のみなさまへ",
      "url": "https://www.pmda.go.jp/RMP/www/181251/516bb8d4-ae14-4571-97af-1580039bed3c/181251_44900C3M1027_01_002RMPm.pdf"
     }
@@ -1907,7 +2092,29 @@
    "hcpMaterials": [],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4490036",
    "submittedYm": "2021年03月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年09月",
+   "kanaGroup": "ア-オ"
+  },
+  {
+   "brandNames": [
+    "オラデオ顆粒分包72mg／オラデオ顆粒分包96mg／オラデオ顆粒分包108mg／オラデオ顆粒分包132mg"
+   ],
+   "company": "株式会社オーファンパシフィック",
+   "genericName": "ベロトラルスタット塩酸塩",
+   "patientMaterials": [
+    {
+     "title": "オラデオ顆粒分包72mg,96mg,108mg,132mgを服用される患者さんとご家族のみなさまへ",
+     "url": "https://www.pmda.go.jp/RMP/www/181251/9ff50652-ca14-4019-b9c0-9f5dc7a2ba53/181251_44900C3D1027_02_001RMPm.pdf"
+    },
+    {
+     "title": "オラデオカプセル150mgを服用される患者さんとご家族のみなさまへ",
+     "url": "https://www.pmda.go.jp/RMP/www/181251/516bb8d4-ae14-4571-97af-1580039bed3c/181251_44900C3M1027_01_002RMPm.pdf"
+    }
+   ],
+   "hcpMaterials": [],
+   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4490036",
+   "submittedYm": "2026年08月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -1969,6 +2176,33 @@
   },
   {
    "brandNames": [
+    "オンスイク注ミリオペン総量1500単位"
+   ],
+   "company": "日本イーライリリー株式会社",
+   "genericName": "インスリン　エフシトラ　アルファ（遺伝子組換え）注射液",
+   "patientMaterials": [
+    {
+     "title": "オンスイクご使用のポイント",
+     "url": "https://www.pmda.go.jp/RMP/www/530471/3e96b137-7cf0-44ed-a315-abc19a561227/530471_24924A8G1027_03_001RMPm.pdf"
+    },
+    {
+     "title": "オンスイク注ミリオペンを使用される患者さんへ",
+     "url": "https://www.pmda.go.jp/RMP/www/530471/3e96b137-7cf0-44ed-a315-abc19a561227/530471_24924A8G1027_02_001RMPm.pdf"
+    }
+   ],
+   "hcpMaterials": [
+    {
+     "title": "オンスイク注ミリオペン適正使用のお願い",
+     "url": "https://www.pmda.go.jp/RMP/www/530471/3e96b137-7cf0-44ed-a315-abc19a561227/530471_24924A8G1027_00_001RMPm.pdf"
+    }
+   ],
+   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/24924A8",
+   "submittedYm": "2026年09月",
+   "updatedYm": "2026年09月",
+   "kanaGroup": "ア-オ"
+  },
+  {
+   "brandNames": [
     "オンボー皮下注100mgオートインジェクター／オンボー皮下注200mgオートインジェクター／オンボー皮下注100mgシリンジ／オンボー皮下注200mgシリンジ"
    ],
    "company": "日本イーライリリー株式会社",
@@ -2011,7 +2245,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2399407",
    "submittedYm": "2023年03月",
-   "updatedYm": "2026年06月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -2058,7 +2292,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2399407",
    "submittedYm": "2023年03月",
-   "updatedYm": "2026年06月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -2078,12 +2312,12 @@
    "hcpMaterials": [
     {
      "title": "オーゼイフルを投与する際の注意事項",
-     "url": "https://www.pmda.go.jp/RMP/www/400256/f8e4381d-5b79-4448-9ea1-d84b5f7b7181/400256_11900C4F1022_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/400256/f8e4381d-5b79-4448-9ea1-d84b5f7b7181/400256_1190037F1026_01_001RMPm.pdf"
     }
    ],
-   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/11900C4",
+   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1190037",
    "submittedYm": "2026年08月",
-   "updatedYm": null,
+   "updatedYm": "2026年10月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -2106,7 +2340,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291086",
    "submittedYm": "2024年09月",
-   "updatedYm": "2025年11月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ア-オ"
   },
   {
@@ -2177,7 +2411,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3969022",
    "submittedYm": "2014年07月",
-   "updatedYm": "2025年12月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "カ-コ"
   },
   {
@@ -2303,6 +2537,30 @@
   },
   {
    "brandNames": [
+    "キイジェクト配合皮下注395mg",
+    "キイジェクト配合皮下注790mg"
+   ],
+   "company": "MSD株式会社",
+   "genericName": "ペムブロリズマブ（遺伝子組換え）・ ベラヒアルロニダーゼ アルファ （遺伝子組換え）",
+   "patientMaterials": [
+    {
+     "title": "キイジェクトによる治療を受けられる患者さんへ",
+     "url": "https://www.pmda.go.jp/RMP/www/170050/2ec804b1-8376-419b-b20f-699781353789/170050_42915A4A1025_02_001RMPm.pdf"
+    }
+   ],
+   "hcpMaterials": [
+    {
+     "title": "適正使用ガイド",
+     "url": "https://www.pmda.go.jp/RMP/www/170050/2ec804b1-8376-419b-b20f-699781353789/170050_42915A4A1025_01_001RMPm.pdf"
+    }
+   ],
+   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/42915A4",
+   "submittedYm": "2026年09月",
+   "updatedYm": "2026年11月",
+   "kanaGroup": "カ-コ"
+  },
+  {
+   "brandNames": [
     "キイトルーダ点滴静注100mg"
    ],
    "company": "MSD株式会社",
@@ -2316,12 +2574,12 @@
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/170050/bb2e759c-bd7f-4577-b27c-342a2524de1d/170050_4291435A1029_01_025RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/170050/bb2e759c-bd7f-4577-b27c-342a2524de1d/170050_4291435A1029_01_026RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291435",
    "submittedYm": "2016年11月",
-   "updatedYm": "2026年03月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "カ-コ"
   },
   {
@@ -2349,6 +2607,38 @@
   },
   {
    "brandNames": [
+    "クライジェファ皮下注300mgオートインジェクター",
+    "クライジェファ皮下注300mgシリンジ"
+   ],
+   "company": "アレクシオンファーマ合同会社",
+   "genericName": "ゲフルリマブ（遺伝子組換え）",
+   "patientMaterials": [
+    {
+     "title": "クライジェファによる治療を始められる患者さん、ご家族の方へ",
+     "url": "https://www.pmda.go.jp/RMP/www/870056/e0456e82-8653-4266-a00f-91dcc1b249b3/870056_63994B5G2027_02_001RMPm.pdf"
+    }
+   ],
+   "hcpMaterials": [
+    {
+     "title": "ワクチン追加接種のためのリマインドレター",
+     "url": "https://www.pmda.go.jp/RMP/www/870056/e0456e82-8653-4266-a00f-91dcc1b249b3/870056_63994B5G2027_04_001RMPm.pdf"
+    },
+    {
+     "title": "患者安全性カード",
+     "url": "https://www.pmda.go.jp/RMP/www/870056/e0456e82-8653-4266-a00f-91dcc1b249b3/870056_63994B5G2027_03_001RMPm.pdf"
+    },
+    {
+     "title": "適正使用ガイド",
+     "url": "https://www.pmda.go.jp/RMP/www/870056/e0456e82-8653-4266-a00f-91dcc1b249b3/870056_63994B5G2027_01_001RMPm.pdf"
+    }
+   ],
+   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/6399437",
+   "submittedYm": "2026年09月",
+   "updatedYm": null,
+   "kanaGroup": "カ-コ"
+  },
+  {
+   "brandNames": [
     "クービビック錠25mg",
     "クービビック錠50mg"
    ],
@@ -2368,7 +2658,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1190033",
    "submittedYm": "2024年11月",
-   "updatedYm": "2025年12月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "カ-コ"
   },
   {
@@ -2380,7 +2670,7 @@
    "patientMaterials": [
     {
      "title": "ケサンラによる治療を受ける方とご家族・介護者の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/530471/59a9692a-0c95-4e64-9ca2-beab4c723fb1/530471_11904A6A1020_01_004RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/530471/59a9692a-0c95-4e64-9ca2-beab4c723fb1/530471_11904A6A1020_01_007RMPm.pdf"
     },
     {
      "title": "治療カード",
@@ -2395,7 +2685,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1190409",
    "submittedYm": "2024年09月",
-   "updatedYm": "2026年06月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "カ-コ"
   },
   {
@@ -2476,7 +2766,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2190044",
    "submittedYm": "2022年04月",
-   "updatedYm": "2026年03月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "カ-コ"
   },
   {
@@ -2499,7 +2789,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/631341P",
    "submittedYm": "2025年08月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "カ-コ"
   },
   {
@@ -2529,7 +2819,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4299004",
    "submittedYm": "2022年09月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "カ-コ"
   },
   {
@@ -2785,7 +3075,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/6222007",
    "submittedYm": "2018年03月",
-   "updatedYm": "2026年04月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "サ-ソ"
   },
   {
@@ -2827,12 +3117,12 @@
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/670227/92af99a0-f9b2-4151-a6ee-c6774a7fd265/670227_3999462A1028_01_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670227/92af99a0-f9b2-4151-a6ee-c6774a7fd265/670227_3999462A1028_01_004RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3999462",
    "submittedYm": "2021年10月",
-   "updatedYm": "2026年04月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "サ-ソ"
   },
   {
@@ -2906,7 +3196,7 @@
     },
     {
      "title": "トルバプタンOD錠「DSEP」を服用される患者さんへ(適応症：ADPKD)",
-     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_02_003RMPm.pdf"
     }
    ],
    "hcpMaterials": [
@@ -2940,7 +3230,7 @@
     },
     {
      "title": "トルバプタンOD錠「DSEP」を処方いただく前に(適応症：ADPKD)",
-     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_01_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_01_003RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2139011",
@@ -3027,7 +3317,7 @@
     },
     {
      "title": "TERMS®説明用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/13554f0f-d1ea-46f3-8682-2532ff4c6876/670142_4291019M1023_07_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/13554f0f-d1ea-46f3-8682-2532ff4c6876/670142_4291019M1023_07_004RMPm.pdf"
     },
     {
      "title": "サリドマイド被害説明用冊子",
@@ -3035,19 +3325,19 @@
     },
     {
      "title": "サリドマイド製剤等安全管理手順（TERMS®）",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/13554f0f-d1ea-46f3-8682-2532ff4c6876/670142_4291019M1023_02_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/13554f0f-d1ea-46f3-8682-2532ff4c6876/670142_4291019M1023_02_004RMPm.pdf"
     },
     {
      "title": "処方医師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/13554f0f-d1ea-46f3-8682-2532ff4c6876/670142_4291019M1023_03_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/13554f0f-d1ea-46f3-8682-2532ff4c6876/670142_4291019M1023_03_004RMPm.pdf"
     },
     {
      "title": "患者用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/13554f0f-d1ea-46f3-8682-2532ff4c6876/670142_4291019M1023_05_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/13554f0f-d1ea-46f3-8682-2532ff4c6876/670142_4291019M1023_05_004RMPm.pdf"
     },
     {
      "title": "特約店責任薬剤師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/13554f0f-d1ea-46f3-8682-2532ff4c6876/670142_4291019M1023_06_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/13554f0f-d1ea-46f3-8682-2532ff4c6876/670142_4291019M1023_06_004RMPm.pdf"
     },
     {
      "title": "緊急避妊方法解説書",
@@ -3055,7 +3345,7 @@
     },
     {
      "title": "責任薬剤師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/13554f0f-d1ea-46f3-8682-2532ff4c6876/670142_4291019M1023_04_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/13554f0f-d1ea-46f3-8682-2532ff4c6876/670142_4291019M1023_04_004RMPm.pdf"
     },
     {
      "title": "適正使用ガイド（クロウ・深瀬（POEMS）症候群）",
@@ -3068,7 +3358,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291019",
    "submittedYm": "2021年02月",
-   "updatedYm": "2025年10月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "サ-ソ"
   },
   {
@@ -3120,7 +3410,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1179062",
    "submittedYm": "2025年12月",
-   "updatedYm": "2026年03月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "サ-ソ"
   },
   {
@@ -3331,18 +3621,18 @@
    "patientMaterials": [
     {
      "title": "ジニイズによる治療を受ける患者様へ",
-     "url": "https://www.pmda.go.jp/RMP/www/150892/956cdced-9bf2-40e8-b50e-e7db986d722d/150892_42914G9A1021_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/150892/956cdced-9bf2-40e8-b50e-e7db986d722d/150892_42914G9A1021_02_003RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/150892/956cdced-9bf2-40e8-b50e-e7db986d722d/150892_4291483A1028_01_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/150892/956cdced-9bf2-40e8-b50e-e7db986d722d/150892_4291483A1028_01_005RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291483",
    "submittedYm": "2025年12月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "サ-ソ"
   },
   {
@@ -3387,12 +3677,12 @@
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/870276/4c961245-8cac-40e1-b78f-0916e61f845f/870276_2189020M1023_01_005RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/870276/4c961245-8cac-40e1-b78f-0916e61f845f/870276_2189020M1023_01_006RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2189020",
    "submittedYm": "2019年06月",
-   "updatedYm": "2026年06月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "サ-ソ"
   },
   {
@@ -3420,7 +3710,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3969023",
    "submittedYm": "2015年03月",
-   "updatedYm": "2026年02月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "サ-ソ"
   },
   {
@@ -3486,10 +3776,6 @@
      "url": "https://www.pmda.go.jp/RMP/www/800155/c214b028-3776-4fa2-9773-ab62b9bb6fb5/800155_3999431A1022_04_003RMPm.pdf"
     },
     {
-     "title": "ステラーラによる乾癬治療について",
-     "url": "https://www.pmda.go.jp/RMP/www/800155/c214b028-3776-4fa2-9773-ab62b9bb6fb5/800155_3999431A1022_02_002RMPm.pdf"
-    },
-    {
      "title": "ステラーラによる潰瘍性大腸炎治療について",
      "url": "https://www.pmda.go.jp/RMP/www/800155/c214b028-3776-4fa2-9773-ab62b9bb6fb5/800155_3999431A1022_05_002RMPm.pdf"
     },
@@ -3502,15 +3788,11 @@
     {
      "title": "ステラーラ適正使用ガイド_クローン病_潰瘍性大腸炎",
      "url": "https://www.pmda.go.jp/RMP/www/800155/c214b028-3776-4fa2-9773-ab62b9bb6fb5/800155_3999431A1022_03_007RMPm.pdf"
-    },
-    {
-     "title": "ステラーラ適正使用ガイド_尋常性乾癬_関節症性乾癬",
-     "url": "https://www.pmda.go.jp/RMP/www/800155/c214b028-3776-4fa2-9773-ab62b9bb6fb5/800155_3999431A1022_01_006RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3999431",
    "submittedYm": "2017年04月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "サ-ソ"
   },
   {
@@ -3548,23 +3830,19 @@
    "genericName": "コロナウイルス（ＳＡＲＳ－ＣｏＶ－２）ＲＮＡワクチン",
    "patientMaterials": [
     {
-     "title": "スパイクバックスの接種を受ける方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/790314/2dc0cd55-0dd4-425b-b044-fc7dfc083213/790314_631341EG1030_02_002RMPm.pdf"
-    },
-    {
      "title": "スパイクバックスを接種されるお子さまと保護者の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/790314/2dc0cd55-0dd4-425b-b044-fc7dfc083213/790314_631341EG1030_03_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/790314/2dc0cd55-0dd4-425b-b044-fc7dfc083213/790314_631341EG1030_03_003RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/790314/2dc0cd55-0dd4-425b-b044-fc7dfc083213/790314_631341EG1030_01_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/790314/2dc0cd55-0dd4-425b-b044-fc7dfc083213/790314_631341EG1030_01_003RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/631341E",
    "submittedYm": "2025年08月",
-   "updatedYm": "2025年12月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "サ-ソ"
   },
   {
@@ -3589,7 +3867,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1139701",
    "submittedYm": "2026年06月",
-   "updatedYm": "2026年07月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "サ-ソ"
   },
   {
@@ -3710,7 +3988,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1229407",
    "submittedYm": "2025年11月",
-   "updatedYm": "2026年06月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "サ-ソ"
   },
   {
@@ -3775,7 +4053,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1229407",
    "submittedYm": "2020年07月",
-   "updatedYm": "2026年06月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "サ-ソ"
   },
   {
@@ -3798,7 +4076,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2499422",
    "submittedYm": "2024年12月",
-   "updatedYm": "2026年07月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "サ-ソ"
   },
   {
@@ -3838,18 +4116,18 @@
    "patientMaterials": [
     {
      "title": "ソホノスカプセルを服用される患者さんおよびご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/151077/3948716a-cdf7-4f8e-8cca-1482cdb36959/151077_39990F6M1020_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/151077/3948716a-cdf7-4f8e-8cca-1482cdb36959/151077_39990F6M1020_01_002RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/151077/3948716a-cdf7-4f8e-8cca-1482cdb36959/151077_39990F6M1020_02_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/151077/3948716a-cdf7-4f8e-8cca-1482cdb36959/151077_39990F6M1020_02_002RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3999069",
    "submittedYm": "2026年03月",
-   "updatedYm": null,
+   "updatedYm": "2026年09月",
    "kanaGroup": "サ-ソ"
   },
   {
@@ -4162,7 +4440,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1190026",
    "submittedYm": "2019年01月",
-   "updatedYm": "2026年01月",
+   "updatedYm": "2026年07月",
    "kanaGroup": "タ-ト"
   },
   {
@@ -4237,7 +4515,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291480",
    "submittedYm": "2025年06月",
-   "updatedYm": "2026年06月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "タ-ト"
   },
   {
@@ -4276,18 +4554,18 @@
    "patientMaterials": [
     {
      "title": "ダトロウェイによる治療を受ける患者さんとご家族へ",
-     "url": "https://www.pmda.go.jp/RMP/www/430574/89ae59f3-b85d-48ef-8246-d3ce980ac5f9/430574_42914F9D1024_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/430574/89ae59f3-b85d-48ef-8246-d3ce980ac5f9/430574_42914F9D1024_01_002RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "ダトロウェイ　適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/430574/89ae59f3-b85d-48ef-8246-d3ce980ac5f9/430574_42914F9D1024_10_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/430574/89ae59f3-b85d-48ef-8246-d3ce980ac5f9/430574_42914F9D1024_10_002RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291474",
    "submittedYm": "2024年12月",
-   "updatedYm": "2026年01月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "タ-ト"
   },
   {
@@ -4305,7 +4583,7 @@
    "hcpMaterials": [
     {
      "title": "ダラキューロ適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/800155/e20a6d56-fe5d-43ac-aaf6-3589abd69a66/800155_42915A0A1027_01_006RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/800155/e20a6d56-fe5d-43ac-aaf6-3589abd69a66/800155_42915A0A1027_01_007RMPm.pdf"
     },
     {
      "title": "輸血に関する注意点",
@@ -4314,7 +4592,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291500",
    "submittedYm": "2021年04月",
-   "updatedYm": "2025年11月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "タ-ト"
   },
   {
@@ -4357,18 +4635,18 @@
    "patientMaterials": [
     {
      "title": "ダーブロック錠による腎性貧血の治療を受けられるみなさまへ",
-     "url": "https://www.pmda.go.jp/RMP/www/340278/d5d95a3e-9493-45c1-83ef-1cdbf27bb960/340278_39990D4F1024_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/340278/d5d95a3e-9493-45c1-83ef-1cdbf27bb960/340278_3999049F1027_02_003RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/340278/d5d95a3e-9493-45c1-83ef-1cdbf27bb960/340278_39990D4F1024_01_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/340278/d5d95a3e-9493-45c1-83ef-1cdbf27bb960/340278_3999049F1027_01_004RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3999049",
    "submittedYm": "2020年07月",
-   "updatedYm": "2024年09月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "タ-ト"
   },
   {
@@ -4380,19 +4658,27 @@
    "genericName": "ツカチニブ　エタノール付加物錠",
    "patientMaterials": [
     {
-     "title": "ツカイザを服用される方へ",
+     "title": "ツカイザを服用される方へ（乳癌）",
      "url": "https://www.pmda.go.jp/RMP/www/672212/51c02d3f-a342-429e-8304-803ab085c370/672212_4291098F1029_20_001RMPm.pdf"
+    },
+    {
+     "title": "ツカイザを服用される方へ（胆道癌）",
+     "url": "https://www.pmda.go.jp/RMP/www/672212/51c02d3f-a342-429e-8304-803ab085c370/672212_4291098F1029_21_002RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
-     "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/672212/51c02d3f-a342-429e-8304-803ab085c370/672212_4291098F1029_10_001RMPm.pdf"
+     "title": "ツカイザ 適正使用ガイド（胆道癌）",
+     "url": "https://www.pmda.go.jp/RMP/www/672212/51c02d3f-a342-429e-8304-803ab085c370/672212_4291098F1029_11_002RMPm.pdf"
+    },
+    {
+     "title": "適正使用ガイド（乳癌）",
+     "url": "https://www.pmda.go.jp/RMP/www/672212/51c02d3f-a342-429e-8304-803ab085c370/672212_4291098F1029_10_004RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291098",
    "submittedYm": "2026年02月",
-   "updatedYm": "2026年04月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "タ-ト"
   },
   {
@@ -4471,7 +4757,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291475",
    "submittedYm": "2024年12月",
-   "updatedYm": "2026年06月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "タ-ト"
   },
   {
@@ -4483,18 +4769,18 @@
    "patientMaterials": [
     {
      "title": "患者ハンドブック",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/66eed8b0-9ab2-405a-a818-d7dfa769230e/450045_4291441A1024_01_014RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/66eed8b0-9ab2-405a-a818-d7dfa769230e/450045_4291441A1024_01_016RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/66eed8b0-9ab2-405a-a818-d7dfa769230e/450045_4291441A1024_00_019RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/66eed8b0-9ab2-405a-a818-d7dfa769230e/450045_4291441A1024_00_021RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291441",
    "submittedYm": "2018年01月",
-   "updatedYm": "2026年07月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "タ-ト"
   },
   {
@@ -4528,27 +4814,31 @@
    "genericName": "チスレリズマブ（遺伝子組換え）",
    "patientMaterials": [
     {
+     "title": "患者向け資材（上咽頭癌：併用療法）",
+     "url": "https://www.pmda.go.jp/RMP/www/701738/acfbef8d-ce27-4ca8-b3b8-c2b1c395f8f8/701738_4291478A1027_05_002RMPm.pdf"
+    },
+    {
      "title": "患者向け資材（胃癌：併用療法）",
-     "url": "https://www.pmda.go.jp/RMP/www/701738/acfbef8d-ce27-4ca8-b3b8-c2b1c395f8f8/701738_4291478A1027_04_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/701738/acfbef8d-ce27-4ca8-b3b8-c2b1c395f8f8/701738_4291478A1027_04_004RMPm.pdf"
     },
     {
      "title": "患者向け資材（食道癌：併用療法）",
-     "url": "https://www.pmda.go.jp/RMP/www/701738/acfbef8d-ce27-4ca8-b3b8-c2b1c395f8f8/701738_4291478A1027_03_006RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/701738/acfbef8d-ce27-4ca8-b3b8-c2b1c395f8f8/701738_4291478A1027_03_007RMPm.pdf"
     },
     {
      "title": "患者向け資材（食道癌：単剤療法）",
-     "url": "https://www.pmda.go.jp/RMP/www/701738/acfbef8d-ce27-4ca8-b3b8-c2b1c395f8f8/701738_4291478A1027_02_005RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/701738/acfbef8d-ce27-4ca8-b3b8-c2b1c395f8f8/701738_4291478A1027_02_006RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/701738/acfbef8d-ce27-4ca8-b3b8-c2b1c395f8f8/701738_4291478A1027_01_004RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/701738/acfbef8d-ce27-4ca8-b3b8-c2b1c395f8f8/701738_4291478A1027_01_006RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291478",
    "submittedYm": "2025年04月",
-   "updatedYm": "2026年09月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "タ-ト"
   },
   {
@@ -4805,7 +5095,7 @@
     },
     {
      "title": "トルバプタンOD錠「DSEP」を服用される患者さんへ(適応症：ADPKD)",
-     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_02_003RMPm.pdf"
     }
    ],
    "hcpMaterials": [
@@ -4839,7 +5129,7 @@
     },
     {
      "title": "トルバプタンOD錠「DSEP」を処方いただく前に(適応症：ADPKD)",
-     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_01_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_01_003RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2139011",
@@ -4886,7 +5176,7 @@
     },
     {
      "title": "トルバプタンOD錠「DSEP」を服用される患者さんへ(適応症：ADPKD)",
-     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_02_003RMPm.pdf"
     }
    ],
    "hcpMaterials": [
@@ -4920,12 +5210,12 @@
     },
     {
      "title": "トルバプタンOD錠「DSEP」を処方いただく前に(適応症：ADPKD)",
-     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_01_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_01_003RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2139011",
    "submittedYm": "2026年04月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年12月",
    "kanaGroup": "タ-ト"
   },
   {
@@ -4968,7 +5258,7 @@
     },
     {
      "title": "トルバプタンOD錠「DSEP」を服用される患者さんへ(適応症：ADPKD)",
-     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_02_003RMPm.pdf"
     }
    ],
    "hcpMaterials": [
@@ -5002,12 +5292,12 @@
     },
     {
      "title": "トルバプタンOD錠「DSEP」を処方いただく前に(適応症：ADPKD)",
-     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_01_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_01_003RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2139011",
    "submittedYm": "2026年04月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年12月",
    "kanaGroup": "タ-ト"
   },
   {
@@ -5049,7 +5339,7 @@
     },
     {
      "title": "トルバプタンOD錠「DSEP」を服用される患者さんへ(適応症：ADPKD)",
-     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_02_003RMPm.pdf"
     }
    ],
    "hcpMaterials": [
@@ -5083,12 +5373,12 @@
     },
     {
      "title": "トルバプタンOD錠「DSEP」を処方いただく前に(適応症：ADPKD)",
-     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_01_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_01_003RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2139011",
    "submittedYm": "2026年04月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年12月",
    "kanaGroup": "タ-ト"
   },
   {
@@ -5131,7 +5421,7 @@
     },
     {
      "title": "トルバプタンOD錠「DSEP」を服用される患者さんへ(適応症：ADPKD)",
-     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_02_003RMPm.pdf"
     }
    ],
    "hcpMaterials": [
@@ -5165,12 +5455,12 @@
     },
     {
      "title": "トルバプタンOD錠「DSEP」を処方いただく前に(適応症：ADPKD)",
-     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_01_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_01_003RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2139011",
    "submittedYm": "2026年04月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年12月",
    "kanaGroup": "タ-ト"
   },
   {
@@ -5213,7 +5503,7 @@
     },
     {
      "title": "トルバプタンOD錠「DSEP」を服用される患者さんへ(適応症：ADPKD)",
-     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_02_003RMPm.pdf"
     }
    ],
    "hcpMaterials": [
@@ -5247,7 +5537,7 @@
     },
     {
      "title": "トルバプタンOD錠「DSEP」を処方いただく前に(適応症：ADPKD)",
-     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_01_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/430773/a98d367e-3bf3-4380-9706-3efc6b1a7d64/430773_2139011F3034_01_003RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2139011",
@@ -5319,12 +5609,12 @@
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/400256/a0c72084-cc7d-4fc1-bd1b-3699fa7d4337/400256_631341GA2025_01_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/400256/a0c72084-cc7d-4fc1-bd1b-3699fa7d4337/400256_631341GA2025_01_004RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/631341G",
    "submittedYm": "2024年09月",
-   "updatedYm": "2025年12月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ナ-ノ"
   },
   {
@@ -5344,12 +5634,12 @@
    "hcpMaterials": [
     {
      "title": "適応患者の選択 -ヌーカラをご使用いただくためのガイド-（鼻茸を伴う慢性副鼻腔炎）",
-     "url": "https://www.pmda.go.jp/RMP/www/340278/0222c8e4-c77b-4be2-85ad-70727e19d253/340278_2290401D1020_04_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/340278/0222c8e4-c77b-4be2-85ad-70727e19d253/340278_2290401D1020_04_003RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2290401",
    "submittedYm": "2016年04月",
-   "updatedYm": "2026年06月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ナ-ノ"
   },
   {
@@ -5373,30 +5663,30 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2451700",
    "submittedYm": "2025年09月",
-   "updatedYm": "2026年02月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ナ-ノ"
   },
   {
    "brandNames": [
     "ハイイータン錠50mg"
    ],
-   "company": "海和製薬株式会社",
+   "company": "大鵬薬品工業株式会社",
    "genericName": "グマロンチニブ水和物",
    "patientMaterials": [
     {
      "title": "ハイイータン錠による治療を受けられる患者さんへ",
-     "url": "https://www.pmda.go.jp/RMP/www/641726/01b9b5fd-0406-42ac-ac00-1cd2f9c5f1cd/641726_42910G8F1021_11_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/400107/5f06f668-5631-4968-9e4c-ef8b162203b5/400107_4291085F1021_02_001RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/641726/01b9b5fd-0406-42ac-ac00-1cd2f9c5f1cd/641726_4291085F1021_10_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/400107/5f06f668-5631-4968-9e4c-ef8b162203b5/400107_4291085F1021_01_001RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291085",
-   "submittedYm": "2024年07月",
-   "updatedYm": "2025年12月",
+   "submittedYm": "2026年10月",
+   "updatedYm": null,
    "kanaGroup": "ハ-ホ"
   },
   {
@@ -5530,7 +5820,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1319408",
    "submittedYm": "2022年03月",
-   "updatedYm": "2026年04月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "ハ-ホ"
   },
   {
@@ -5565,18 +5855,18 @@
    "patientMaterials": [
     {
      "title": "バベンチオによる治療を受ける患者さんへ",
-     "url": "https://www.pmda.go.jp/RMP/www/380079/19ec56b7-8ab2-48fa-b2c6-8907bf67f19e/380079_4291438A1022_02_011RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/380079/19ec56b7-8ab2-48fa-b2c6-8907bf67f19e/380079_4291438A1022_02_012RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/380079/19ec56b7-8ab2-48fa-b2c6-8907bf67f19e/380079_4291438A1022_01_012RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/380079/19ec56b7-8ab2-48fa-b2c6-8907bf67f19e/380079_4291438A1022_01_013RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291438",
    "submittedYm": "2017年11月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "ハ-ホ"
   },
   {
@@ -5681,7 +5971,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3999469",
    "submittedYm": "2023年04月",
-   "updatedYm": "2025年09月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "ハ-ホ"
   },
   {
@@ -5702,9 +5992,9 @@
      "url": "https://www.pmda.go.jp/RMP/www/630004/7f9ed8c4-8a09-411f-9e0c-3d9b5eeac247/630004_42910J8F1020_01_001RMPm.pdf"
     }
    ],
-   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/42910J8",
+   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291103",
    "submittedYm": "2026年08月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "ハ-ホ"
   },
   {
@@ -5748,18 +6038,18 @@
    "patientMaterials": [
     {
      "title": "ヒブサーゴの治療を受ける患者さんとそのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/340278/d0470346-c460-4d67-97bf-7a91097e8f1c/340278_62504B0G1021_02_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/340278/d0470346-c460-4d67-97bf-7a91097e8f1c/340278_6250412G1027_02_002RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/340278/d0470346-c460-4d67-97bf-7a91097e8f1c/340278_62504B0G1021_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/340278/d0470346-c460-4d67-97bf-7a91097e8f1c/340278_6250412G1027_01_002RMPm.pdf"
     }
    ],
-   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/62504B0",
+   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/6250412",
    "submittedYm": "2026年08月",
-   "updatedYm": "2026年09月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "ハ-ホ"
   },
   {
@@ -5837,7 +6127,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1179059",
    "submittedYm": "2023年11月",
-   "updatedYm": "2026年07月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "ハ-ホ"
   },
   {
@@ -5973,7 +6263,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1290001",
    "submittedYm": "2020年09月",
-   "updatedYm": "2025年12月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ハ-ホ"
   },
   {
@@ -6000,7 +6290,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2190043",
    "submittedYm": "2021年11月",
-   "updatedYm": "2025年12月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ハ-ホ"
   },
   {
@@ -6035,11 +6325,15 @@
    "patientMaterials": [
     {
      "title": "ファビハルタを服用されるC3腎症の患者さんへ",
-     "url": "https://www.pmda.go.jp/RMP/www/300242/b2826be4-7f0a-4763-ba9c-951dbc678464/300242_3999064M1020_05_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300242/b2826be4-7f0a-4763-ba9c-951dbc678464/300242_3999064M1020_05_002RMPm.pdf"
+    },
+    {
+     "title": "ファビハルタを服用されるIgA腎症の患者さんへ",
+     "url": "https://www.pmda.go.jp/RMP/www/300242/b2826be4-7f0a-4763-ba9c-951dbc678464/300242_3999064M1020_06_001RMPm.pdf"
     },
     {
      "title": "ファビハルタを服用される発作性夜間ヘモグロビン尿症（PNH）の患者さんへ",
-     "url": "https://www.pmda.go.jp/RMP/www/300242/b2826be4-7f0a-4763-ba9c-951dbc678464/300242_3999064M1020_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300242/b2826be4-7f0a-4763-ba9c-951dbc678464/300242_3999064M1020_02_003RMPm.pdf"
     },
     {
      "title": "ファビハルタ患者安全性カード",
@@ -6048,17 +6342,17 @@
    ],
    "hcpMaterials": [
     {
-     "title": "適正使用ガイド（C3腎症）",
-     "url": "https://www.pmda.go.jp/RMP/www/300242/b2826be4-7f0a-4763-ba9c-951dbc678464/300242_3999064M1020_04_001RMPm.pdf"
+     "title": "適正使用ガイド（C3腎症/IgA腎症）",
+     "url": "https://www.pmda.go.jp/RMP/www/300242/b2826be4-7f0a-4763-ba9c-951dbc678464/300242_3999064M1020_04_002RMPm.pdf"
     },
     {
      "title": "適正使用ガイド（発作性夜間ヘモグロビン尿症）",
-     "url": "https://www.pmda.go.jp/RMP/www/300242/b2826be4-7f0a-4763-ba9c-951dbc678464/300242_3999064M1020_01_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300242/b2826be4-7f0a-4763-ba9c-951dbc678464/300242_3999064M1020_01_003RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3999064",
    "submittedYm": "2024年06月",
-   "updatedYm": "2026年04月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "ハ-ホ"
   },
   {
@@ -6200,7 +6494,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/8219701",
    "submittedYm": "2014年07月",
-   "updatedYm": "2024年06月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ハ-ホ"
   },
   {
@@ -6271,9 +6565,9 @@
      "url": "https://www.pmda.go.jp/RMP/www/630499/9d92bc64-9ed3-484a-8581-931e55efc06e/630499_11900C3M1027_01_001RMPm.pdf"
     }
    ],
-   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/11900C3",
+   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1190038",
    "submittedYm": "2026年06月",
-   "updatedYm": "2026年07月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ハ-ホ"
   },
   {
@@ -6304,12 +6598,12 @@
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/340278/28d2eec1-a95f-44a5-9709-13d061bd9971/340278_42914G5D1020_01_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/340278/28d2eec1-a95f-44a5-9709-13d061bd9971/340278_4291484D1029_01_004RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291484",
    "submittedYm": "2025年05月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ハ-ホ"
   },
   {
@@ -6470,18 +6764,18 @@
    "patientMaterials": [
     {
      "title": "プルヴィクト静注による治療を受ける患者さんとご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/300242/8b519a0e-c065-4595-b365-93e6478ea5e0/300242_42914G7A1022_01_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300242/8b519a0e-c065-4595-b365-93e6478ea5e0/300242_4291481A1029_01_003RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/300242/8b519a0e-c065-4595-b365-93e6478ea5e0/300242_4291481A1029_02_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300242/8b519a0e-c065-4595-b365-93e6478ea5e0/300242_4291481A1029_02_002RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291481",
    "submittedYm": "2025年09月",
-   "updatedYm": "2026年07月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ハ-ホ"
   },
   {
@@ -6639,18 +6933,18 @@
    "patientMaterials": [
     {
      "title": "ヘルネクシオスを服用する患者さんとご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/650168/f479f8c7-ae48-421a-8926-60a50d6aa823/650168_4291096F1020_02_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/650168/f479f8c7-ae48-421a-8926-60a50d6aa823/650168_4291096F1020_02_002RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/650168/f479f8c7-ae48-421a-8926-60a50d6aa823/650168_4291096F1020_01_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/650168/f479f8c7-ae48-421a-8926-60a50d6aa823/650168_4291096F1020_01_003RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291096",
    "submittedYm": "2025年09月",
-   "updatedYm": "2026年09月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ハ-ホ"
   },
   {
@@ -6700,7 +6994,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291467",
    "submittedYm": "2023年04月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "ハ-ホ"
   },
   {
@@ -6834,7 +7128,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291072",
    "submittedYm": "2021年04月",
-   "updatedYm": "2023年10月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ハ-ホ"
   },
   {
@@ -7251,38 +7545,196 @@
    "patientMaterials": [
     {
      "title": "PDF 以外の資材一覧（患者向け）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_08_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_08_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_04_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_04_003RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_05_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_05_003RMPm.pdf"
+    },
+    {
+     "title": "PDF 以外の資材一覧（患者向け）",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_05_002RMPm.pdf"
+    },
+    {
+     "title": "レブメイトのご案内",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_07_002RMPm.pdf"
+    },
+    {
+     "title": "患者さんのご家族の方へ",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_08_002RMPm.pdf"
+    },
+    {
+     "title": "PDF以外の資材一覧（患者向け）",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_05_001RMPm.pdf"
+    },
+    {
+     "title": "レブメイトのご案内",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_06_002RMPm.pdf"
+    },
+    {
+     "title": "患者さんのご家族の方へ",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_07_002RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_02_003RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_01_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_01_004RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_03_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_03_003RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_06_006RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_06_007RMPm.pdf"
+    },
+    {
+     "title": "RevMateガイダンス",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_01_002RMPm.pdf"
+    },
+    {
+     "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_02_002RMPm.pdf"
+    },
+    {
+     "title": "レブメイトのご案内（医療関係者用）",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_03_002RMPm.pdf"
+    },
+    {
+     "title": "適正使用ガイド",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_04_003RMPm.pdf"
+    },
+    {
+     "title": "RevMateガイダンス",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_01_002RMPm.pdf"
+    },
+    {
+     "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_02_002RMPm.pdf"
+    },
+    {
+     "title": "レブメイトのご案内（医療関係者用）",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_03_002RMPm.pdf"
+    },
+    {
+     "title": "適正使用ガイド",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_04_001RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291038",
    "submittedYm": "2021年07月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年12月",
+   "kanaGroup": "ハ-ホ"
+  },
+  {
+   "brandNames": [
+    "ポマリドミドカプセル1mg「F」",
+    "ポマリドミドカプセル2mg「F」",
+    "ポマリドミドカプセル3mg「F」",
+    "ポマリドミドカプセル4mg「F」"
+   ],
+   "company": "富士製薬工業株式会社",
+   "genericName": "ポマリドミド",
+   "patientMaterials": [
+    {
+     "title": "PDF 以外の資材一覧（患者向け）",
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_08_003RMPm.pdf"
+    },
+    {
+     "title": "レブメイトのご案内",
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_04_003RMPm.pdf"
+    },
+    {
+     "title": "患者さんのご家族の方へ",
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_05_003RMPm.pdf"
+    },
+    {
+     "title": "PDF 以外の資材一覧（患者向け）",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_05_002RMPm.pdf"
+    },
+    {
+     "title": "レブメイトのご案内",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_07_002RMPm.pdf"
+    },
+    {
+     "title": "患者さんのご家族の方へ",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_08_002RMPm.pdf"
+    },
+    {
+     "title": "PDF以外の資材一覧（患者向け）",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_05_001RMPm.pdf"
+    },
+    {
+     "title": "レブメイトのご案内",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_06_002RMPm.pdf"
+    },
+    {
+     "title": "患者さんのご家族の方へ",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_07_002RMPm.pdf"
+    }
+   ],
+   "hcpMaterials": [
+    {
+     "title": "RevMateガイダンス",
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_02_003RMPm.pdf"
+    },
+    {
+     "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_01_004RMPm.pdf"
+    },
+    {
+     "title": "レブメイトのご案内（医療関係者用）",
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_03_003RMPm.pdf"
+    },
+    {
+     "title": "適正使用ガイド",
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_06_007RMPm.pdf"
+    },
+    {
+     "title": "RevMateガイダンス",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_01_002RMPm.pdf"
+    },
+    {
+     "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_02_002RMPm.pdf"
+    },
+    {
+     "title": "レブメイトのご案内（医療関係者用）",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_03_002RMPm.pdf"
+    },
+    {
+     "title": "適正使用ガイド",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_04_003RMPm.pdf"
+    },
+    {
+     "title": "RevMateガイダンス",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_01_002RMPm.pdf"
+    },
+    {
+     "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_02_002RMPm.pdf"
+    },
+    {
+     "title": "レブメイトのご案内（医療関係者用）",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_03_002RMPm.pdf"
+    },
+    {
+     "title": "適正使用ガイド",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_04_001RMPm.pdf"
+    }
+   ],
+   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291038",
+   "submittedYm": "2026年09月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ハ-ホ"
   },
   {
@@ -7297,42 +7749,94 @@
    "patientMaterials": [
     {
      "title": "PDF 以外の資材一覧（患者向け）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_05_001RMPm.pdf"
-    },
-    {
-     "title": "ポマリドミドカプセル「トーワ」を服用される方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_06_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_08_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_07_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_04_003RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_08_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_05_003RMPm.pdf"
+    },
+    {
+     "title": "PDF 以外の資材一覧（患者向け）",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_05_002RMPm.pdf"
+    },
+    {
+     "title": "レブメイトのご案内",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_07_002RMPm.pdf"
+    },
+    {
+     "title": "患者さんのご家族の方へ",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_08_002RMPm.pdf"
+    },
+    {
+     "title": "PDF以外の資材一覧（患者向け）",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_05_001RMPm.pdf"
+    },
+    {
+     "title": "レブメイトのご案内",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_06_002RMPm.pdf"
+    },
+    {
+     "title": "患者さんのご家族の方へ",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_07_002RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_02_003RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_02_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_01_004RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_03_003RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_04_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/f408b277-fb24-4fce-8ad6-5c7218f78a21/670605_4291038M1026_06_007RMPm.pdf"
+    },
+    {
+     "title": "RevMateガイダンス",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_01_002RMPm.pdf"
+    },
+    {
+     "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_02_002RMPm.pdf"
+    },
+    {
+     "title": "レブメイトのご案内（医療関係者用）",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_03_002RMPm.pdf"
+    },
+    {
+     "title": "適正使用ガイド",
+     "url": "https://www.pmda.go.jp/RMP/www/480235/afb16dda-bb8c-4484-ba2f-6cdf9efa907e/480235_42910A4M1039_04_003RMPm.pdf"
+    },
+    {
+     "title": "RevMateガイダンス",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_01_002RMPm.pdf"
+    },
+    {
+     "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_02_002RMPm.pdf"
+    },
+    {
+     "title": "レブメイトのご案内（医療関係者用）",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_03_002RMPm.pdf"
+    },
+    {
+     "title": "適正使用ガイド",
+     "url": "https://www.pmda.go.jp/RMP/www/670109/d734a782-bf29-49f9-999c-083a7b1e6d46/670109_42910A4M1055_04_001RMPm.pdf"
     }
    ],
-   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/42910A4",
+   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291038",
    "submittedYm": "2026年08月",
-   "updatedYm": null,
+   "updatedYm": "2026年11月",
    "kanaGroup": "ハ-ホ"
   },
   {
@@ -7404,7 +7908,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2499422",
    "submittedYm": "2022年09月",
-   "updatedYm": "2026年07月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "マ-モ"
   },
   {
@@ -7696,12 +8200,12 @@
    "hcpMaterials": [
     {
      "title": "適正使用のお願い",
-     "url": "https://www.pmda.go.jp/RMP/www/620095/89032328-e179-4c9e-a6df-4ac26b080d73/620095_1190028D1026_01_006RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/620095/89032328-e179-4c9e-a6df-4ac26b080d73/620095_1190028D1026_01_007RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1190028",
    "submittedYm": "2020年04月",
-   "updatedYm": "2025年12月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "マ-モ"
   },
   {
@@ -7811,18 +8315,18 @@
    "patientMaterials": [
     {
      "title": "ヤーボイによる治療を受ける方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/6e5933de-24c0-430d-9933-8a618d7f3680/670605_4291430A1026_01_013RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/6e5933de-24c0-430d-9933-8a618d7f3680/670605_4291430A1026_01_014RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/6e5933de-24c0-430d-9933-8a618d7f3680/670605_4291430A1026_04_022RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/6e5933de-24c0-430d-9933-8a618d7f3680/670605_4291430A1026_04_023RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291430",
    "submittedYm": "2015年07月",
-   "updatedYm": "2026年05月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ヤ-ヨ"
   },
   {
@@ -7880,26 +8384,34 @@
    "patientMaterials": [
     {
      "title": "ユプリズナによる治療を受ける患者さんへ (IgG4関連疾患)",
-     "url": "https://www.pmda.go.jp/RMP/www/400315/2e56c807-8c2e-4de6-9572-1c1b28191147/400315_6399429A1026_04_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/400315/2e56c807-8c2e-4de6-9572-1c1b28191147/400315_6399429A1026_04_004RMPm.pdf"
+    },
+    {
+     "title": "ユプリズナによる治療を受ける患者さんへ (全身型重症筋無力症)",
+     "url": "https://www.pmda.go.jp/RMP/www/400315/2e56c807-8c2e-4de6-9572-1c1b28191147/400315_6399429A1026_06_001RMPm.pdf"
     },
     {
      "title": "ユプリズナによる治療を受ける患者さんへ (視神経脊髄炎スペクトラム障害)",
-     "url": "https://www.pmda.go.jp/RMP/www/400315/2e56c807-8c2e-4de6-9572-1c1b28191147/400315_6399429A1026_02_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/400315/2e56c807-8c2e-4de6-9572-1c1b28191147/400315_6399429A1026_02_006RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "ユプリズナ適正使用ガイド (IgG4関連疾患)",
-     "url": "https://www.pmda.go.jp/RMP/www/400315/2e56c807-8c2e-4de6-9572-1c1b28191147/400315_6399429A1026_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/400315/2e56c807-8c2e-4de6-9572-1c1b28191147/400315_6399429A1026_03_004RMPm.pdf"
+    },
+    {
+     "title": "ユプリズナ適正使用ガイド (全身型重症筋無力症)",
+     "url": "https://www.pmda.go.jp/RMP/www/400315/2e56c807-8c2e-4de6-9572-1c1b28191147/400315_6399429A1026_05_001RMPm.pdf"
     },
     {
      "title": "ユプリズナ適正使用ガイド (視神経脊髄炎スペクトラム障害)",
-     "url": "https://www.pmda.go.jp/RMP/www/400315/2e56c807-8c2e-4de6-9572-1c1b28191147/400315_6399429A1026_01_005RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/400315/2e56c807-8c2e-4de6-9572-1c1b28191147/400315_6399429A1026_01_008RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/6399429",
    "submittedYm": "2021年04月",
-   "updatedYm": "2026年09月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "ヤ-ヨ"
   },
   {
@@ -8020,25 +8532,47 @@
    "hcpMaterials": [
     {
      "title": "「妊娠している女性、妊娠している可能性のある女性、又は妊娠する可能性のある女性」に関するお願い",
-     "url": "https://www.pmda.go.jp/RMP/www/170050/201cc49a-cc7d-482f-9178-d9c06f740932/170050_62500B6M1020_03_005RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/170050/201cc49a-cc7d-482f-9178-d9c06f740932/170050_6250051M1028_03_005RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/6250051",
    "submittedYm": "2021年12月",
-   "updatedYm": "2026年06月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ラ-ロ"
   },
   {
    "brandNames": [
-    "ラジカット注30mg",
-    "ラジカット点滴静注バッグ30mg"
+    "ラジカット内用懸濁液2.1%"
    ],
-   "company": "田辺ファーマ株式会社",
-   "genericName": "日局エダラボン",
+   "company": "塩野義製薬株式会社",
+   "genericName": "エダラボン",
+   "patientMaterials": [
+    {
+     "title": "ラジカット内用懸濁液2.1%を服用される患者さんとご家族の方へ",
+     "url": "https://www.pmda.go.jp/RMP/www/340018/636d34b7-318a-4817-baff-e80092790aac/340018_1190032S1021_02_001RMPm.pdf"
+    }
+   ],
+   "hcpMaterials": [
+    {
+     "title": "筋萎縮性側索硬化症（ALS）適正使用ガイド",
+     "url": "https://www.pmda.go.jp/RMP/www/340018/636d34b7-318a-4817-baff-e80092790aac/340018_1190032S1021_01_001RMPm.pdf"
+    }
+   ],
+   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1190032",
+   "submittedYm": "2026年09月",
+   "updatedYm": null,
+   "kanaGroup": "ラ-ロ"
+  },
+  {
+   "brandNames": [
+    "ラジカット注30mg／ラジカット点滴静注バッグ30mg"
+   ],
+   "company": "塩野義製薬株式会社",
+   "genericName": "エダラボン",
    "patientMaterials": [
     {
      "title": "ラジカットによる筋萎縮性側索硬化症（ALS）治療を受けられる患者さんとご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/400315/6eba6676-657f-43cb-a9ad-b00dd4a8b6e6/400315_1190401A1023_03_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/340018/b1e91301-2377-4d7c-9326-828bce7d8b34/340018_1190401A1023_03_001RMPm.pdf"
     },
     {
      "title": "エダラボン「NP」による筋萎縮性側索硬化症（ALS）治療を受けられる患者さんとご家族の方へ",
@@ -8048,11 +8582,11 @@
    "hcpMaterials": [
     {
      "title": "筋萎縮性側索硬化症（ALS）在宅診療の手引き",
-     "url": "https://www.pmda.go.jp/RMP/www/400315/6eba6676-657f-43cb-a9ad-b00dd4a8b6e6/400315_1190401A1023_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/340018/b1e91301-2377-4d7c-9326-828bce7d8b34/340018_1190401A1023_02_001RMPm.pdf"
     },
     {
      "title": "筋萎縮性側索硬化症（ALS）適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/400315/6eba6676-657f-43cb-a9ad-b00dd4a8b6e6/400315_1190401A1023_01_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/340018/b1e91301-2377-4d7c-9326-828bce7d8b34/340018_1190401A1023_01_001RMPm.pdf"
     },
     {
      "title": "筋萎縮性側索硬化症（ALS）在宅診療の手引き",
@@ -8064,31 +8598,8 @@
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1190401",
-   "submittedYm": "2015年07月",
-   "updatedYm": "2026年09月",
-   "kanaGroup": "ラ-ロ"
-  },
-  {
-   "brandNames": [
-    "ラジカット内用懸濁液2.1%"
-   ],
-   "company": "田辺ファーマ株式会社",
-   "genericName": "エダラボン懸濁液",
-   "patientMaterials": [
-    {
-     "title": "ラジカット内用懸濁液2.1%を服用される患者さんとご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/400315/c84e6d87-7582-4732-9612-275dc0e8eeb1/400315_11900B8S1025_02_001RMPm.pdf"
-    }
-   ],
-   "hcpMaterials": [
-    {
-     "title": "筋萎縮性側索硬化症（ALS）適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/400315/c84e6d87-7582-4732-9612-275dc0e8eeb1/400315_11900B8S1025_01_002RMPm.pdf"
-    }
-   ],
-   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1190032",
-   "submittedYm": "2023年01月",
-   "updatedYm": "2026年09月",
+   "submittedYm": "2026年09月",
+   "updatedYm": null,
    "kanaGroup": "ラ-ロ"
   },
   {
@@ -8181,7 +8692,7 @@
    "hcpMaterials": [],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1259701",
    "submittedYm": "2022年01月",
-   "updatedYm": "2023年10月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ラ-ロ"
   },
   {
@@ -8623,7 +9134,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3999060",
    "submittedYm": "2023年06月",
-   "updatedYm": "2025年12月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ラ-ロ"
   },
   {
@@ -8658,30 +9169,31 @@
    "patientMaterials": [
     {
      "title": "リブタヨによる治療を受けられる患者さんへ",
-     "url": "https://www.pmda.go.jp/RMP/www/850555/4bc4fee8-c916-40a5-8edf-b8ad3f4b746c/850555_42914E9A1024_04_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/850555/4bc4fee8-c916-40a5-8edf-b8ad3f4b746c/850555_42914E9A1024_04_002RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "リブタヨ　適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/850555/4bc4fee8-c916-40a5-8edf-b8ad3f4b746c/850555_42914E9A1024_01_008RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/850555/4bc4fee8-c916-40a5-8edf-b8ad3f4b746c/850555_42914E9A1024_01_009RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291466",
    "submittedYm": "2024年06月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "ラ-ロ"
   },
   {
    "brandNames": [
-    "リブロファズ配合皮下注"
+    "リブロファズ配合皮下注",
+    "リブロファズ配合皮下注 22ml"
    ],
    "company": "ヤンセンファーマ株式会社",
    "genericName": "アミバンタマブ（遺伝子組換え）・ボルヒアルロニダーゼ　アルファ（遺伝子組換え）",
    "patientMaterials": [
     {
      "title": "リブロファズとラズクルーズの併用療法を受けられる方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/800155/fafcee51-f4ae-4314-9f71-7079c016843c/800155_42915A3A1020_03_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/800155/fafcee51-f4ae-4314-9f71-7079c016843c/800155_42915A3A1020_03_003RMPm.pdf"
     },
     {
      "title": "リブロファズの治療を受けられる方へ　EGFR遺伝子エクソン20挿入変異陽性の非小細胞肺がん",
@@ -8695,12 +9207,12 @@
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/800155/fafcee51-f4ae-4314-9f71-7079c016843c/800155_42915A3A1020_01_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/800155/fafcee51-f4ae-4314-9f71-7079c016843c/800155_42915A3A1020_01_003RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291503",
    "submittedYm": "2025年12月",
-   "updatedYm": "2026年03月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ラ-ロ"
   },
   {
@@ -8724,7 +9236,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291052",
    "submittedYm": "2018年01月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ラ-ロ"
   },
   {
@@ -8751,7 +9263,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2499407",
    "submittedYm": "2015年11月",
-   "updatedYm": "2026年04月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ラ-ロ"
   },
   {
@@ -8778,7 +9290,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2499407",
    "submittedYm": "2024年05月",
-   "updatedYm": "2026年04月",
+   "updatedYm": "2026年09月",
    "kanaGroup": "ラ-ロ"
   },
   {
@@ -8799,6 +9311,10 @@
    ],
    "hcpMaterials": [
     {
+     "title": "リンヴォック適正使用ガイド（AA）",
+     "url": "https://www.pmda.go.jp/RMP/www/112130/59f36165-9e20-401d-81cb-514052cbe10e/112130_3999048G2024_14_001RMPm.pdf"
+    },
+    {
      "title": "リンヴォック適正使用ガイド（AD）",
      "url": "https://www.pmda.go.jp/RMP/www/112130/59f36165-9e20-401d-81cb-514052cbe10e/112130_3999048G2024_12_007RMPm.pdf"
     },
@@ -8813,7 +9329,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3999048",
    "submittedYm": "2020年02月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ラ-ロ"
   },
   {
@@ -8859,7 +9375,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291458",
    "submittedYm": "2023年03月",
-   "updatedYm": "2024年04月",
+   "updatedYm": "2026年10月",
    "kanaGroup": "ラ-ロ"
   },
   {
@@ -8871,30 +9387,30 @@
    "patientMaterials": [
     {
      "title": "ルンスミオによる治療をはじめる方とご家族へ ルンスミオハンドブック",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/f3970b41-b28f-4a51-a26a-12a8dcf1391e/450045_4291476A1028_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/f3970b41-b28f-4a51-a26a-12a8dcf1391e/450045_4291476A1028_02_003RMPm.pdf"
     },
     {
      "title": "ルンスミオによる治療をはじめる方とご家族へ ルンスミオハンドブック",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/a33fb9cf-bda4-4ee3-aca7-8d7d756e0d30/450045_42914G0A3023_02_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/a33fb9cf-bda4-4ee3-aca7-8d7d756e0d30/450045_42914G0A3020_02_002RMPm.pdf"
     },
     {
      "title": "ルンスミオ＋ポライビーによる治療をはじめる方へ　ルンスミオ＋ポライビーハンドブック",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/a33fb9cf-bda4-4ee3-aca7-8d7d756e0d30/450045_4291476A3020_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/a33fb9cf-bda4-4ee3-aca7-8d7d756e0d30/450045_4291476A3020_03_002RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "ルンスミオ適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/f3970b41-b28f-4a51-a26a-12a8dcf1391e/450045_4291476A1028_01_004RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/f3970b41-b28f-4a51-a26a-12a8dcf1391e/450045_4291476A1028_01_005RMPm.pdf"
     },
     {
      "title": "ルンスミオ適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/a33fb9cf-bda4-4ee3-aca7-8d7d756e0d30/450045_4291476A3020_01_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/a33fb9cf-bda4-4ee3-aca7-8d7d756e0d30/450045_4291476A3020_01_004RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291476",
    "submittedYm": "2025年12月",
-   "updatedYm": "2026年03月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ラ-ロ"
   },
   {
@@ -8906,30 +9422,30 @@
    "patientMaterials": [
     {
      "title": "ルンスミオによる治療をはじめる方とご家族へ ルンスミオハンドブック",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/f3970b41-b28f-4a51-a26a-12a8dcf1391e/450045_4291476A1028_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/f3970b41-b28f-4a51-a26a-12a8dcf1391e/450045_4291476A1028_02_003RMPm.pdf"
     },
     {
      "title": "ルンスミオによる治療をはじめる方とご家族へ ルンスミオハンドブック",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/a33fb9cf-bda4-4ee3-aca7-8d7d756e0d30/450045_42914G0A3023_02_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/a33fb9cf-bda4-4ee3-aca7-8d7d756e0d30/450045_42914G0A3020_02_002RMPm.pdf"
     },
     {
      "title": "ルンスミオ＋ポライビーによる治療をはじめる方へ　ルンスミオ＋ポライビーハンドブック",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/a33fb9cf-bda4-4ee3-aca7-8d7d756e0d30/450045_4291476A3020_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/a33fb9cf-bda4-4ee3-aca7-8d7d756e0d30/450045_4291476A3020_03_002RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "ルンスミオ適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/f3970b41-b28f-4a51-a26a-12a8dcf1391e/450045_4291476A1028_01_004RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/f3970b41-b28f-4a51-a26a-12a8dcf1391e/450045_4291476A1028_01_005RMPm.pdf"
     },
     {
      "title": "ルンスミオ適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/450045/a33fb9cf-bda4-4ee3-aca7-8d7d756e0d30/450045_4291476A3020_01_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/450045/a33fb9cf-bda4-4ee3-aca7-8d7d756e0d30/450045_4291476A3020_01_004RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291476",
    "submittedYm": "2025年02月",
-   "updatedYm": "2026年03月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ラ-ロ"
   },
   {
@@ -9000,18 +9516,57 @@
    "patientMaterials": [
     {
      "title": "患者向け資材",
-     "url": "https://www.pmda.go.jp/RMP/www/170033/4f6e6c58-f13c-47dc-a64d-2cec1f754a72/170033_11904A5A1025_02_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/170033/4f6e6c58-f13c-47dc-a64d-2cec1f754a72/170033_11904A5A1025_02_006RMPm.pdf"
+    },
+    {
+     "title": "患者向け資材",
+     "url": "https://www.pmda.go.jp/RMP/www/170033/2af13fc2-b176-4614-8216-ce32417b8b3a/170033_1190408G1028_02_002RMPm.pdf"
     }
    ],
    "hcpMaterials": [
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/170033/4f6e6c58-f13c-47dc-a64d-2cec1f754a72/170033_11904A5A1025_01_004RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/170033/4f6e6c58-f13c-47dc-a64d-2cec1f754a72/170033_11904A5A1025_01_007RMPm.pdf"
+    },
+    {
+     "title": "適正使用ガイド",
+     "url": "https://www.pmda.go.jp/RMP/www/170033/2af13fc2-b176-4614-8216-ce32417b8b3a/170033_1190408G1028_01_002RMPm.pdf"
     }
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1190408",
    "submittedYm": "2023年11月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年11月",
+   "kanaGroup": "ラ-ロ"
+  },
+  {
+   "brandNames": [
+    "レケンビ皮下注250mgペン"
+   ],
+   "company": "エーザイ株式会社",
+   "genericName": "レカネマブ（遺伝子組換え）",
+   "patientMaterials": [
+    {
+     "title": "患者向け資材",
+     "url": "https://www.pmda.go.jp/RMP/www/170033/4f6e6c58-f13c-47dc-a64d-2cec1f754a72/170033_11904A5A1025_02_006RMPm.pdf"
+    },
+    {
+     "title": "患者向け資材",
+     "url": "https://www.pmda.go.jp/RMP/www/170033/2af13fc2-b176-4614-8216-ce32417b8b3a/170033_1190408G1028_02_002RMPm.pdf"
+    }
+   ],
+   "hcpMaterials": [
+    {
+     "title": "適正使用ガイド",
+     "url": "https://www.pmda.go.jp/RMP/www/170033/4f6e6c58-f13c-47dc-a64d-2cec1f754a72/170033_11904A5A1025_01_007RMPm.pdf"
+    },
+    {
+     "title": "適正使用ガイド",
+     "url": "https://www.pmda.go.jp/RMP/www/170033/2af13fc2-b176-4614-8216-ce32417b8b3a/170033_1190408G1028_01_002RMPm.pdf"
+    }
+   ],
+   "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/1190408",
+   "submittedYm": "2026年10月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ラ-ロ"
   },
   {
@@ -9049,39 +9604,39 @@
    "patientMaterials": [
     {
      "title": "PDF 以外の資材一覧（患者向け）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_07_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_07_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_04_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_04_003RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_05_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_05_003RMPm.pdf"
     },
     {
      "title": "PDF 以外の資材一覧（患者向け）",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_05_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_05_002RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_06_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_06_002RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_07_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_07_002RMPm.pdf"
     },
     {
      "title": "PDF 以外の資材一覧（患者向け）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_05_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_05_002RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_06_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_06_002RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_07_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_07_002RMPm.pdf"
     },
     {
      "title": "PDF以外の資材一覧（患者向け）",
@@ -9101,11 +9656,11 @@
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_06_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_06_002RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_07_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_07_002RMPm.pdf"
     },
     {
      "title": "患者向け資材一覧",
@@ -9115,47 +9670,47 @@
    "hcpMaterials": [
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_02_003RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_01_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_01_004RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_03_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_03_003RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_06_007RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_06_009RMPm.pdf"
     },
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_01_002RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_02_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_03_002RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_04_005RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_04_006RMPm.pdf"
     },
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_01_002RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_02_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_03_002RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
@@ -9179,15 +9734,15 @@
     },
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_01_002RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_02_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_03_002RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
@@ -9195,7 +9750,7 @@
     },
     {
      "title": "TERMS®説明用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_07_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_07_003RMPm.pdf"
     },
     {
      "title": "サリドマイド被害説明用冊子",
@@ -9203,11 +9758,11 @@
     },
     {
      "title": "サリドマイド製剤等安全管理手順（TERMS®）",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_01_002RMPm.pdf"
     },
     {
      "title": "処方医師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_03_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_03_003RMPm.pdf"
     },
     {
      "title": "医療従事者向け資材一覧",
@@ -9215,11 +9770,11 @@
     },
     {
      "title": "患者用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_05_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_05_003RMPm.pdf"
     },
     {
      "title": "特約店責任薬剤師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_06_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_06_003RMPm.pdf"
     },
     {
      "title": "緊急避妊方法解説書",
@@ -9227,11 +9782,11 @@
     },
     {
      "title": "責任薬剤師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_04_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_04_003RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_02_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_02_004RMPm.pdf"
     },
     {
      "title": "避妊方法解説書",
@@ -9240,7 +9795,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291024",
    "submittedYm": "2023年09月",
-   "updatedYm": "2026年07月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ラ-ロ"
   },
   {
@@ -9253,39 +9808,39 @@
    "patientMaterials": [
     {
      "title": "PDF 以外の資材一覧（患者向け）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_07_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_07_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_04_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_04_003RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_05_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_05_003RMPm.pdf"
     },
     {
      "title": "PDF 以外の資材一覧（患者向け）",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_05_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_05_002RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_06_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_06_002RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_07_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_07_002RMPm.pdf"
     },
     {
      "title": "PDF 以外の資材一覧（患者向け）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_05_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_05_002RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_06_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_06_002RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_07_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_07_002RMPm.pdf"
     },
     {
      "title": "PDF以外の資材一覧（患者向け）",
@@ -9305,11 +9860,11 @@
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_06_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_06_002RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_07_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_07_002RMPm.pdf"
     },
     {
      "title": "患者向け資材一覧",
@@ -9319,47 +9874,47 @@
    "hcpMaterials": [
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_02_003RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_01_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_01_004RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_03_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_03_003RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_06_007RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_06_009RMPm.pdf"
     },
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_01_002RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_02_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_03_002RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_04_005RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_04_006RMPm.pdf"
     },
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_01_002RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_02_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_03_002RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
@@ -9383,15 +9938,15 @@
     },
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_01_002RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_02_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_03_002RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
@@ -9399,7 +9954,7 @@
     },
     {
      "title": "TERMS®説明用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_07_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_07_003RMPm.pdf"
     },
     {
      "title": "サリドマイド被害説明用冊子",
@@ -9407,11 +9962,11 @@
     },
     {
      "title": "サリドマイド製剤等安全管理手順（TERMS®）",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_01_002RMPm.pdf"
     },
     {
      "title": "処方医師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_03_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_03_003RMPm.pdf"
     },
     {
      "title": "医療従事者向け資材一覧",
@@ -9419,11 +9974,11 @@
     },
     {
      "title": "患者用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_05_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_05_003RMPm.pdf"
     },
     {
      "title": "特約店責任薬剤師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_06_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_06_003RMPm.pdf"
     },
     {
      "title": "緊急避妊方法解説書",
@@ -9431,11 +9986,11 @@
     },
     {
      "title": "責任薬剤師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_04_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_04_003RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_02_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_02_004RMPm.pdf"
     },
     {
      "title": "避妊方法解説書",
@@ -9444,7 +9999,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291024",
    "submittedYm": "2025年02月",
-   "updatedYm": "2026年07月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ラ-ロ"
   },
   {
@@ -9457,39 +10012,39 @@
    "patientMaterials": [
     {
      "title": "PDF 以外の資材一覧（患者向け）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_07_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_07_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_04_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_04_003RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_05_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_05_003RMPm.pdf"
     },
     {
      "title": "PDF 以外の資材一覧（患者向け）",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_05_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_05_002RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_06_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_06_002RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_07_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_07_002RMPm.pdf"
     },
     {
      "title": "PDF 以外の資材一覧（患者向け）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_05_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_05_002RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_06_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_06_002RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_07_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_07_002RMPm.pdf"
     },
     {
      "title": "PDF以外の資材一覧（患者向け）",
@@ -9509,11 +10064,11 @@
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_06_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_06_002RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_07_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_07_002RMPm.pdf"
     },
     {
      "title": "患者向け資材一覧",
@@ -9523,47 +10078,47 @@
    "hcpMaterials": [
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_02_003RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_01_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_01_004RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_03_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_03_003RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_06_007RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_06_009RMPm.pdf"
     },
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_01_002RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_02_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_03_002RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_04_005RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_04_006RMPm.pdf"
     },
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_01_002RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_02_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_03_002RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
@@ -9587,15 +10142,15 @@
     },
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_01_002RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_02_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_03_002RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
@@ -9603,7 +10158,7 @@
     },
     {
      "title": "TERMS®説明用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_07_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_07_003RMPm.pdf"
     },
     {
      "title": "サリドマイド被害説明用冊子",
@@ -9611,11 +10166,11 @@
     },
     {
      "title": "サリドマイド製剤等安全管理手順（TERMS®）",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_01_002RMPm.pdf"
     },
     {
      "title": "処方医師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_03_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_03_003RMPm.pdf"
     },
     {
      "title": "医療従事者向け資材一覧",
@@ -9623,11 +10178,11 @@
     },
     {
      "title": "患者用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_05_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_05_003RMPm.pdf"
     },
     {
      "title": "特約店責任薬剤師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_06_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_06_003RMPm.pdf"
     },
     {
      "title": "緊急避妊方法解説書",
@@ -9635,11 +10190,11 @@
     },
     {
      "title": "責任薬剤師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_04_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_04_003RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_02_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_02_004RMPm.pdf"
     },
     {
      "title": "避妊方法解説書",
@@ -9648,7 +10203,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291024",
    "submittedYm": "2023年03月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ラ-ロ"
   },
   {
@@ -9661,39 +10216,39 @@
    "patientMaterials": [
     {
      "title": "PDF 以外の資材一覧（患者向け）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_07_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_07_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_04_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_04_003RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_05_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_05_003RMPm.pdf"
     },
     {
      "title": "PDF 以外の資材一覧（患者向け）",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_05_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_05_002RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_06_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_06_002RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_07_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_07_002RMPm.pdf"
     },
     {
      "title": "PDF 以外の資材一覧（患者向け）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_05_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_05_002RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_06_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_06_002RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_07_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_07_002RMPm.pdf"
     },
     {
      "title": "PDF以外の資材一覧（患者向け）",
@@ -9713,11 +10268,11 @@
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_06_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_06_002RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_07_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_07_002RMPm.pdf"
     },
     {
      "title": "患者向け資材一覧",
@@ -9727,47 +10282,47 @@
    "hcpMaterials": [
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_02_003RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_01_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_01_004RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_03_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_03_003RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_06_007RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_06_009RMPm.pdf"
     },
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_01_002RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_02_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_03_002RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_04_005RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_04_006RMPm.pdf"
     },
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_01_002RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_02_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_03_002RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
@@ -9791,15 +10346,15 @@
     },
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_01_002RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_02_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_03_002RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
@@ -9807,7 +10362,7 @@
     },
     {
      "title": "TERMS®説明用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_07_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_07_003RMPm.pdf"
     },
     {
      "title": "サリドマイド被害説明用冊子",
@@ -9815,11 +10370,11 @@
     },
     {
      "title": "サリドマイド製剤等安全管理手順（TERMS®）",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_01_002RMPm.pdf"
     },
     {
      "title": "処方医師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_03_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_03_003RMPm.pdf"
     },
     {
      "title": "医療従事者向け資材一覧",
@@ -9827,11 +10382,11 @@
     },
     {
      "title": "患者用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_05_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_05_003RMPm.pdf"
     },
     {
      "title": "特約店責任薬剤師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_06_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_06_003RMPm.pdf"
     },
     {
      "title": "緊急避妊方法解説書",
@@ -9839,11 +10394,11 @@
     },
     {
      "title": "責任薬剤師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_04_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_04_003RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_02_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_02_004RMPm.pdf"
     },
     {
      "title": "避妊方法解説書",
@@ -9852,7 +10407,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291024",
    "submittedYm": "2024年11月",
-   "updatedYm": "2026年08月",
+   "updatedYm": "2026年11月",
    "kanaGroup": "ラ-ロ"
   },
   {
@@ -9864,39 +10419,39 @@
    "patientMaterials": [
     {
      "title": "PDF 以外の資材一覧（患者向け）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_07_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_07_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_04_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_04_003RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_05_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_05_003RMPm.pdf"
     },
     {
      "title": "PDF 以外の資材一覧（患者向け）",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_05_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_05_002RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_06_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_06_002RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_07_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_07_002RMPm.pdf"
     },
     {
      "title": "PDF 以外の資材一覧（患者向け）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_05_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_05_002RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_06_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_06_002RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_07_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_07_002RMPm.pdf"
     },
     {
      "title": "PDF以外の資材一覧（患者向け）",
@@ -9916,11 +10471,11 @@
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_06_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_06_002RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_07_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_07_002RMPm.pdf"
     },
     {
      "title": "患者向け資材一覧",
@@ -9930,47 +10485,47 @@
    "hcpMaterials": [
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_02_003RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_01_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_01_004RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_03_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_03_003RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_06_007RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_06_009RMPm.pdf"
     },
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_01_002RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_02_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_03_002RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_04_005RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_04_006RMPm.pdf"
     },
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_01_002RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_02_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_03_002RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
@@ -9994,15 +10549,15 @@
     },
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_01_002RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_02_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_03_002RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
@@ -10010,7 +10565,7 @@
     },
     {
      "title": "TERMS®説明用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_07_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_07_003RMPm.pdf"
     },
     {
      "title": "サリドマイド被害説明用冊子",
@@ -10018,11 +10573,11 @@
     },
     {
      "title": "サリドマイド製剤等安全管理手順（TERMS®）",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_01_002RMPm.pdf"
     },
     {
      "title": "処方医師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_03_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_03_003RMPm.pdf"
     },
     {
      "title": "医療従事者向け資材一覧",
@@ -10030,11 +10585,11 @@
     },
     {
      "title": "患者用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_05_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_05_003RMPm.pdf"
     },
     {
      "title": "特約店責任薬剤師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_06_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_06_003RMPm.pdf"
     },
     {
      "title": "緊急避妊方法解説書",
@@ -10042,11 +10597,11 @@
     },
     {
      "title": "責任薬剤師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_04_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_04_003RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_02_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_02_004RMPm.pdf"
     },
     {
      "title": "避妊方法解説書",
@@ -10093,39 +10648,39 @@
    "patientMaterials": [
     {
      "title": "PDF 以外の資材一覧（患者向け）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_07_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_07_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_04_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_04_003RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_05_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_05_003RMPm.pdf"
     },
     {
      "title": "PDF 以外の資材一覧（患者向け）",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_05_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_05_002RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_06_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_06_002RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_07_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_07_002RMPm.pdf"
     },
     {
      "title": "PDF 以外の資材一覧（患者向け）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_05_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_05_002RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_06_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_06_002RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_07_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_07_002RMPm.pdf"
     },
     {
      "title": "PDF以外の資材一覧（患者向け）",
@@ -10145,11 +10700,11 @@
     },
     {
      "title": "レブメイトのご案内",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_06_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_06_002RMPm.pdf"
     },
     {
      "title": "患者さんのご家族の方へ",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_07_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_07_002RMPm.pdf"
     },
     {
      "title": "患者向け資材一覧",
@@ -10159,47 +10714,47 @@
    "hcpMaterials": [
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_02_003RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_01_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_01_004RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_03_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_03_003RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_06_007RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670605/0b30ca81-8697-440d-8d99-b18fd63ad429/670605_4291024M1024_06_009RMPm.pdf"
     },
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_01_002RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_02_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_03_002RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_04_005RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/300119/df2df51f-1527-4a0f-a754-c058e2d63613/300119_42910A8M1037_04_006RMPm.pdf"
     },
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_01_002RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_02_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_42910A8M1061_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/480235/30aea53e-a781-43ba-b7d0-3e6e2799ebc3/480235_4291024M1067_03_002RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
@@ -10223,15 +10778,15 @@
     },
     {
      "title": "RevMateガイダンス",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_01_002RMPm.pdf"
     },
     {
      "title": "RevMate（レナリドミド・ポマリドミド適正管理手順）",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_02_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_02_003RMPm.pdf"
     },
     {
      "title": "レブメイトのご案内（医療関係者用）",
-     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_03_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670109/53ee9e6d-df3a-4ebd-8168-dc145ddf1628/670109_4291024M1040_03_002RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
@@ -10239,7 +10794,7 @@
     },
     {
      "title": "TERMS®説明用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_07_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_07_003RMPm.pdf"
     },
     {
      "title": "サリドマイド被害説明用冊子",
@@ -10247,11 +10802,11 @@
     },
     {
      "title": "サリドマイド製剤等安全管理手順（TERMS®）",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_01_001RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_01_002RMPm.pdf"
     },
     {
      "title": "処方医師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_03_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_03_003RMPm.pdf"
     },
     {
      "title": "医療従事者向け資材一覧",
@@ -10259,11 +10814,11 @@
     },
     {
      "title": "患者用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_05_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_05_003RMPm.pdf"
     },
     {
      "title": "特約店責任薬剤師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_06_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_06_003RMPm.pdf"
     },
     {
      "title": "緊急避妊方法解説書",
@@ -10271,11 +10826,11 @@
     },
     {
      "title": "責任薬剤師用冊子",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_04_002RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_04_003RMPm.pdf"
     },
     {
      "title": "適正使用ガイド",
-     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_02_003RMPm.pdf"
+     "url": "https://www.pmda.go.jp/RMP/www/670142/447fd23f-b8f8-4572-b688-1111f1fc312e/670142_4291024M2071_02_004RMPm.pdf"
     },
     {
      "title": "避妊方法解説書",
@@ -10284,7 +10839,7 @@
    ],
    "detailUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/4291024",
    "submittedYm": "2021年07月",
-   "updatedYm": "2026年07月",
+   "updatedYm": "2026年12月",
    "kanaGroup": "ラ-ロ"
   },
   {
